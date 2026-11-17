@@ -3,6 +3,7 @@ using System;
 using System.Collections.Generic;
 using System.Runtime.CompilerServices;
 using UnityEngine;
+using UnityEngine.AI;
 
 public class SpawnManager
 {
@@ -90,12 +91,22 @@ public class SpawnManager
 
 		public float m_Evaluation;
 
+		// Cached result of the last navmesh reachability test (see IsReachableFromSpawnPoint).
+		public bool m_Reachable;
+
+		public float m_ReachCheckTime;
+
+		public bool m_UnreachableLogged;
+
 		public SpawnPointRec(SpawnPointEnemy Point, SpawnZoneRec ZoneRec)
 		{
 			m_SpawnPoint = Point;
 			m_SpawnZone = ZoneRec;
 			m_SpawnCounter = 0;
 			m_LastSpawnTime = float.MinValue;
+			m_Reachable = false;
+			m_ReachCheckTime = float.MinValue;
+			m_UnreachableLogged = false;
 		}
 	}
 
@@ -123,6 +134,23 @@ public class SpawnManager
 	public const int TotalEnemies = 8;
 
 	private const int SchedulingCount = 10;
+
+	// --- Spawn point reachability test ---
+	// Max number of fresh path solves per spawn attempt. If none of them succeed the spawn
+	// is left for the next tick (the director keeps requesting spawns while needed).
+	private const int MaxPathTestsPerSpawn = 12;
+
+	// How long a reachability result is reused before the spawn point is re-tested.
+	// Keeps repeated failed attempts (every frame) from re-solving the same paths.
+	private const float ReachabilityCacheTime = 2f;
+
+	// Search radius used to snap a spawn point / the player onto the navmesh.
+	private const float SpawnPointNavSampleRadius = 2f;
+
+	// Logs each unreachable spawn point once per mission, to help identify bad levels.
+	public static bool LogUnreachableSpawnPoints = true;
+
+	private NavMeshPath m_ReachPath;
 
 	private Director m_Director;
 
@@ -226,6 +254,8 @@ public class SpawnManager
 		m_Enabled = false;
 		m_PlanningIndex = 0;
 		m_VisLayerMask = ~(ObjectLayerMask.Enemy | ObjectLayerMask.IgnoreRaycast);
+		m_ReachPath = new NavMeshPath();
+		PlayerNavTracker.Reset();
 	}
 
 	private void Done()
@@ -347,6 +377,8 @@ public class SpawnManager
 				if ((m_SpawnFailTimer += DeltaTime) > 2.5f)
 				{
 					m_EnemyQueue.Dequeue();
+					// Reset so we skip one queued enemy per 2.5s of failures, not one per frame.
+					m_SpawnFailTimer = 0f;
 				}
 				return;
 			}
@@ -511,14 +543,77 @@ public class SpawnManager
 			break;
 		}
 		m_SpawnPoints.Sort(CompareByEvaluation);
+		// Player's navmesh position, or the last known good one if the player is somewhere unreachable.
+		Vector3 playerNavPos;
+		bool canTestReachability = PlayerNavTracker.TryGetTargetPosition(out playerNavPos);
+		float now = Time.timeSinceLevelLoad;
+		int pathTests = 0;
 		foreach (SpawnPointRec spawnPoint in m_SpawnPoints)
 		{
-			if (CanBeUsed(spawnPoint, EnemyType))
+			if (!CanBeUsed(spawnPoint, EnemyType))
 			{
+				continue;
+			}
+			if (!canTestReachability)
+			{
+				// Player isn't (and never has been) on the navmesh - can't validate, keep old behaviour.
+				return spawnPoint;
+			}
+			bool reachable;
+			if (now - spawnPoint.m_ReachCheckTime < ReachabilityCacheTime)
+			{
+				reachable = spawnPoint.m_Reachable;
+			}
+			else
+			{
+				if (pathTests >= MaxPathTestsPerSpawn)
+				{
+					// Out of path tests for this attempt - try again next tick.
+					return null;
+				}
+				pathTests++;
+				reachable = IsReachableFromSpawnPoint(spawnPoint, playerNavPos);
+				spawnPoint.m_Reachable = reachable;
+				spawnPoint.m_ReachCheckTime = now;
+			}
+			if (reachable)
+			{
+				PlayerNavTracker.ReportReachable(playerNavPos);
 				return spawnPoint;
 			}
 		}
 		return null;
+	}
+
+	// True if an enemy spawned at Rec could walk to the player along the navmesh
+	// (including off-mesh links). Partial paths count as unreachable.
+	private bool IsReachableFromSpawnPoint(SpawnPointRec Rec, Vector3 PlayerNavPos)
+	{
+		Vector3 spawnPos = Rec.m_SpawnPoint.Transform.position;
+		NavMeshHit hit;
+		if (!NavMesh.SamplePosition(spawnPos, out hit, SpawnPointNavSampleRadius, PlayerNavTracker.AreaMask))
+		{
+			LogUnreachable(Rec, "is not on the navmesh");
+			return false;
+		}
+		if (!NavMesh.CalculatePath(hit.position, PlayerNavPos, PlayerNavTracker.AreaMask, m_ReachPath) || m_ReachPath.status != NavMeshPathStatus.PathComplete)
+		{
+			LogUnreachable(Rec, "has no complete path to the player (" + m_ReachPath.status + ")");
+			return false;
+		}
+		return true;
+	}
+
+	private void LogUnreachable(SpawnPointRec Rec, string Reason)
+	{
+		if (!LogUnreachableSpawnPoints || Rec.m_UnreachableLogged)
+		{
+			return;
+		}
+		Rec.m_UnreachableLogged = true;
+		SpawnPointEnemy point = Rec.m_SpawnPoint;
+		string zoneName = (Rec.m_SpawnZone != null && Rec.m_SpawnZone.m_SpawnZone != null) ? Rec.m_SpawnZone.m_SpawnZone.name : "?";
+		Debug.LogWarning("SpawnManager: spawn point '" + point.name + "' (zone '" + zoneName + "', pos " + point.Transform.position + ") " + Reason + " - skipping it.", point);
 	}
 
 	private void EvaluateRandom()

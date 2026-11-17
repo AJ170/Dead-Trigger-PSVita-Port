@@ -12,6 +12,11 @@ internal class GOAPActionGoToWeaponRange : GOAPAction
 
 	private E_MotionType MotionType;
 
+	// True while the player is unreachable and we're heading for PlayerNavTracker's last known good position.
+	private bool UsingFallbackTarget;
+
+	private const float FallbackArriveDistanceSqr = 2.25f;
+
 	public GOAPActionGoToWeaponRange(AgentHuman owner)
 		: base(E_GOAPAction.GotoWeaponRange, owner)
 	{
@@ -35,7 +40,8 @@ internal class GOAPActionGoToWeaponRange : GOAPAction
 		PrevBerserk = false;
 		Owner.WorldState.SetWSProperty(E_PropKey.Berserk, false);
 		SetMotionType();
-		Vector3 targetPos = ((!Owner.BlackBoard.DangerousEnemy) ? Owner.Transform.position : Owner.BlackBoard.DangerousEnemy.Transform.position);
+		UsingFallbackTarget = false;
+		Vector3 targetPos = ((!Owner.BlackBoard.DangerousEnemy) ? Owner.Transform.position : PlayerNavTracker.GetChasePosition(Owner.BlackBoard.DangerousEnemy, out UsingFallbackTarget));
 		CreateAgentActionGoTo(targetPos);
 	}
 
@@ -43,7 +49,13 @@ internal class GOAPActionGoToWeaponRange : GOAPAction
 	{
 		if (!Owner.BlackBoard.ActionPointOn && (bool)Owner.BlackBoard.DangerousEnemy)
 		{
-			CreateAgentActionGoTo(Owner.BlackBoard.DangerousEnemy.Transform.position);
+			Vector3 targetPos = PlayerNavTracker.GetChasePosition(Owner.BlackBoard.DangerousEnemy, out UsingFallbackTarget);
+			if (UsingFallbackTarget && (Action == null || !Action.IsActive()) && (Owner.Transform.position - targetPos).sqrMagnitude < FallbackArriveDistanceSqr)
+			{
+				// Waiting at the last known good position for the player to come back - don't re-issue the move.
+				return;
+			}
+			CreateAgentActionGoTo(targetPos);
 		}
 	}
 
@@ -131,6 +143,11 @@ internal class GOAPActionGoToWeaponRange : GOAPAction
 	{
 		if (Owner.BlackBoard.ActionPointOn)
 		{
+			return false;
+		}
+		if (UsingFallbackTarget)
+		{
+			// Reaching the fallback point doesn't put us in weapon range of the player - keep waiting.
 			return false;
 		}
 		if ((Owner.Transform.position - Position).sqrMagnitude < Owner.BlackBoard.sqrWeaponRange)
