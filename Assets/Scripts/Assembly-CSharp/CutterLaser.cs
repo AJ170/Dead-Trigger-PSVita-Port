@@ -125,7 +125,8 @@ public class CutterLaser : MonoBehaviour
 		{
 			return;
 		}
-		float num = (float)Math.PI * 2f / m_SpinDuration;
+		//float num = (float)Math.PI * 2f / m_SpinDuration;
+		float num = 360f / m_SpinDuration;
 		switch (m_State)
 		{
 		case State.Activating:
