@@ -21,6 +21,7 @@ Shader "Vita/Character/SH Diffuse Cubemap Specular" {
 		Pass
 		{
 			CGPROGRAM
+			#include "../../Shader/DTLightmap.cginc"
 			#pragma vertex vert
 			#pragma fragment frag
 			#pragma target 3.0
@@ -137,6 +138,7 @@ Shader "Vita/Character/SH Diffuse Cubemap Specular" {
 				// === FINAL ===
 				half3 finalColor = diffuse.rgb * lighting + specular;
 
+				finalColor *= DT_PROBE_SCALE;
 				UNITY_APPLY_FOG(i.fogCoord, finalColor);
 
 				return half4(finalColor, 1.0) + _ScreenTint  + glossboost * 0.2;

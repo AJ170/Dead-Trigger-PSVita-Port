@@ -67,6 +67,13 @@ public class ProjectileCrossbow : Projectile
 		foreach (HitInfo item in list)
 		{
 			RaycastHit data = item.data;
+			// A collider the sweep starts inside (e.g. a trigger volume the bolt is flying through) comes back
+			// with distance 0 and point (0,0,0). Using it moved the bolt to the world origin, which then failed
+			// the 60 m range check and killed the bolt. Anything solid there was hit by last frame's sweep.
+			if (data.distance <= 0f)
+			{
+				continue;
+			}
 			sqrMagnitude = (data.point - StartPos).sqrMagnitude;
 			if (data.transform == Settings.IgnoreTransform || sqrMagnitude < 1f)
 			{

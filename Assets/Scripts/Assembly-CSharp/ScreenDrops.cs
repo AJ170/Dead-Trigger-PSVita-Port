@@ -28,7 +28,17 @@ public class ScreenDrops : MonoBehaviour
 
 		// Per-drop blend between m_DropColorA and m_DropColorB, picked once at spawn.
 		public float m_ColorT;
+
+		// Goo blob colour (see SpawnGoo); alpha 0 = a plain water drop. Sent to the shaders as the
+		// vertex colour, so poison and vomit goo can be on screen at once in their own colours.
+		public Color m_GooColor;
+
+		// Already wiped off and fading out (WipeGoo).
+		public bool m_Wiped;
 	}
+
+	// How long a wiped-off goo blob takes to fade away.
+	private const float GooWipeFadeTime = 0.25f;
 
 	public static ScreenDrops Instance;
 
@@ -198,6 +208,10 @@ public class ScreenDrops : MonoBehaviour
 	// there inverted the image refracted inside each drop.
 	//
 	// If the sheen drops ever rise on a platform, this is the single value to invert.
+	//
+	// Since the post-processing restore (VitaFrameComposer) the sheen shader takes the sign from Unity's
+	// _ProjectionParams.x instead, which gives the same values here (editor -y, Vita screen +y) and is also right when
+	// the world camera draws into the composer's texture. _FlipY is still set but unused.
 	public static float ClipYSign
 	{
 		get
@@ -298,12 +312,25 @@ public class ScreenDrops : MonoBehaviour
 			array3[num3].x = decal.m_Duration;
 			array3[num3].y = 0f;
 			num3++;
-			// The four vertices of this drop all share its tile.
+			// The four vertices of this drop all share its tile and colour.
+			// Water: rgb = the per-drop A/B shade (the shaders scale the drop's bend by it), alpha 0.
+			// Goo: rgb = the goo colour, a little darker or lighter per blob; alpha = goo strength.
+			Color dropColor;
+			if (decal.m_GooColor.a > 0f)
+			{
+				dropColor = decal.m_GooColor * Mathf.Lerp(0.8f, 1.1f, decal.m_ColorT);
+				dropColor.a = decal.m_GooColor.a;
+			}
+			else
+			{
+				dropColor = Color.Lerp(m_DropColorA, m_DropColorB, decal.m_ColorT);
+				dropColor.a = 0f;
+			}
 			for (int k = num3 - 4; k < num3; k++)
 			{
 				tileOrigins[k] = tileOrigin;
 				tileSizes[k] = tileSize;
-				colors[k] = Color.Lerp(m_DropColorA, m_DropColorB, decal.m_ColorT);
+				colors[k] = dropColor;
 			}
 		}
 		array[num3].x = -9999f;
@@ -359,13 +386,102 @@ public class ScreenDrops : MonoBehaviour
 		}
 	}
 
-	public void SpawnDrops(uint cnt)
+	// Pick a drop's normal-map tile. Done once at spawn; the drop keeps it for its lifetime.
+	private void PickTile(ref DecalInfo item)
 	{
-		float time = Time.timeSinceLevelLoad;
 		int tilesX = Mathf.Max(1, m_DropsTexTilesX);
 		int tilesY = Mathf.Max(1, m_DropsTexTilesY);
 		float tileW = 1f / (float)tilesX;
 		float tileH = 1f / (float)tilesY;
+		int col = Random.Range(0, tilesX);
+		int row = Random.Range(0, tilesY);
+		item.m_UVMin = new Vector2(col * tileW, row * tileH);
+		item.m_UVMax = new Vector2(item.m_UVMin.x + tileW, item.m_UVMin.y + tileH);
+	}
+
+	// One goo blob: the final mission's poison (GobEffectBlood) or a vomit hit (GobEffect). Same
+	// mesh, tiles and shaders as the rain. pos is in NDC (-1..1, +y = top of the screen), size is
+	// the width in the same units as m_DropMinSize, slideSpeed is the downward drift in NDC
+	// units/sec. color: rgb = goo colour, a = strength (how opaque the blob is below Ultra, how
+	// strongly it tints the view on Ultra).
+	public bool SpawnGoo(Vector2 pos, float size, float duration, float slideSpeed, Color color)
+	{
+		if (m_NumSpawnedDrops >= m_MaxVisibleDrops)
+		{
+			return false;
+		}
+		DecalInfo item = default(DecalInfo);
+		item.m_Pos = pos;
+		item.m_Size[0] = size;
+		// Rounder than a water drop.
+		item.m_Size[1] = size * Random.Range(0.9f, 1.2f);
+		item.m_VelY = slideSpeed;
+		item.m_ColorT = Random.value;
+		PickTile(ref item);
+		item.m_Rot = 0f;
+		item.m_SpawnTime = Time.timeSinceLevelLoad;
+		item.m_Duration = duration;
+		item.m_IsDrop = true;
+		item.m_Id = -1;
+		// Alpha 0 would make it a water drop.
+		color.a = Mathf.Max(color.a, 0.01f);
+		item.m_GooColor = color;
+		m_NumSpawnedDrops++;
+		m_Decals.Add(item);
+		m_DecalsVersion++;
+		return true;
+	}
+
+	// Wipe goo off where a finger swipes (GobEffect.CleanGob). pos is in NDC like SpawnGoo, radius
+	// is the finger's reach in NDC x units. Touched blobs stop sliding and fade out over
+	// GooWipeFadeTime. Water drops can't be wiped. Returns true if any goo is on screen.
+	public bool WipeGoo(Vector2 pos, float radius)
+	{
+		float now = Time.timeSinceLevelLoad;
+		bool anyGoo = false;
+		for (int i = 0; i < m_Decals.Count; i++)
+		{
+			DecalInfo decal = m_Decals[i];
+			if (decal.m_GooColor.a <= 0f)
+			{
+				continue;
+			}
+			anyGoo = true;
+			if (decal.m_Wiped)
+			{
+				continue;
+			}
+			float elapsed = now - decal.m_SpawnTime;
+			float z = 1f - elapsed / decal.m_Duration;
+			if (z <= 0f)
+			{
+				continue;
+			}
+			Vector2 center = decal.m_Pos;
+			center.y -= decal.m_VelY * elapsed;
+			// The blob's quad is stretched in y by the aspect ratio (see UpdateMeshBuffers), and so
+			// is the radius, so both are round in pixels.
+			float dx = (pos.x - center.x) / (decal.m_Size.x * 0.5f + radius);
+			float dy = (pos.y - center.y) / ((decal.m_Size.y * 0.5f + radius) * m_AspectRatio);
+			if (dx * dx + dy * dy > 1f)
+			{
+				continue;
+			}
+			// Freeze it where it is, and re-time it so its fade (vertex z) runs from its current
+			// value to 0 over GooWipeFadeTime; KillOldDecals then removes it as usual.
+			decal.m_Pos = center;
+			decal.m_VelY = 0f;
+			decal.m_Duration = GooWipeFadeTime / z;
+			decal.m_SpawnTime = now - (1f - z) * decal.m_Duration;
+			decal.m_Wiped = true;
+			m_Decals[i] = decal;
+		}
+		return anyGoo;
+	}
+
+	public void SpawnDrops(uint cnt)
+	{
+		float time = Time.timeSinceLevelLoad;
 		for (uint num2 = 0u; num2 < cnt; num2++)
 		{
 			if (m_NumSpawnedDrops >= m_MaxVisibleDrops)
@@ -382,11 +498,7 @@ public class ScreenDrops : MonoBehaviour
 			// Downward drift speed (NDC units/sec); bigger drops run faster.
 			item.m_VelY = Random.Range(0.14f, 0.3f) + value * 0.6f;
 			item.m_ColorT = Random.value;
-			// Pick this drop's tile once, here. It is stored in the drop and never changes.
-			int col = Random.Range(0, tilesX);
-			int row = Random.Range(0, tilesY);
-			item.m_UVMin = new Vector2(col * tileW, row * tileH);
-			item.m_UVMax = new Vector2(item.m_UVMin.x + tileW, item.m_UVMin.y + tileH);
+			PickTile(ref item);
 			item.m_Rot = 0f;
 			item.m_SpawnTime = time;
 			item.m_Duration = m_DropsDuration + Random.Range(0f, m_DropsDuration * m_DropsDurationVariation);

@@ -14,6 +14,7 @@ Shader "MADFINGER/FX/Geom wave" {
             Tags { "LIGHTMODE"="ForwardBase" "RenderType"="Opaque" }
 
             CGPROGRAM
+            #include "DTLightmap.cginc"
             #pragma vertex vert
             #pragma fragment frag
 
@@ -104,7 +105,7 @@ Shader "MADFINGER/FX/Geom wave" {
                 float4 tmpvar_2;
                 tmpvar_2 = tex2D (_MainTex, i.uv.xy);
                 c_1.w = tmpvar_2.w;
-                c_1.xyz = (tmpvar_2.xyz * (2.0 * UNITY_SAMPLE_TEX2D (unity_Lightmap, i.uv1).xyz));
+                c_1.xyz = (tmpvar_2.xyz * (DT_LIGHTMAP_SCALE * UNITY_SAMPLE_TEX2D (unity_Lightmap, i.uv1).xyz));
                 return c_1;
             }
             ENDCG

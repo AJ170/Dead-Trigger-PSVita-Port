@@ -12,6 +12,7 @@ Shader "MADFINGER/Environment/Dual diffuse with lightmap" {
 			Tags { "RenderType"="Opaque" }
 
 			CGPROGRAM
+			#include "DTLightmap.cginc"
             #pragma vertex vert
             #pragma fragment frag
 
@@ -57,7 +58,7 @@ Shader "MADFINGER/Environment/Dual diffuse with lightmap" {
                 float4 tmpvar_2;
                 tmpvar_2 = lerp (tex2D (_MainTex0, i.uv.xy), tex2D (_MainTex1, i.uv1), i.color.wwww);
                 res_1.w = tmpvar_2.w;
-                res_1.xyz = (tmpvar_2.xyz * (2.0 * UNITY_SAMPLE_TEX2D (unity_Lightmap, i.uv.zw).xyz));
+                res_1.xyz = (tmpvar_2.xyz * (DT_LIGHTMAP_SCALE * UNITY_SAMPLE_TEX2D (unity_Lightmap, i.uv.zw).xyz));
                 return res_1;
             }
             ENDCG

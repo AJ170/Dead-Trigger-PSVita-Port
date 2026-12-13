@@ -13,6 +13,7 @@ Shader "Vita/Environment/Cubemap Specular Optimized" {
 
             Pass {
                 CGPROGRAM
+                #include "DTLightmap.cginc"
                 #pragma vertex vert
                 #pragma fragment frag
                 #pragma target 3.0
@@ -85,10 +86,9 @@ Shader "Vita/Environment/Cubemap Specular Optimized" {
                     half4 baseColor = tex2D(_MainTex, i.uv);
 
                     // Sample lightmap (1 sample)
-                    half3 lightmap = DecodeLightmap(UNITY_SAMPLE_TEX2D(unity_Lightmap, i.uv1));
-#if defined(SHADER_API_PSP2)
-    lightmap *= 0.4;
-#endif
+                    // The levels' lightmaps are the original game's, read raw: DecodeLightmap() takes a square root on the Vita
+                    // (UNITY_FORCE_LINEAR_READ_FOR_RGBM), which turned orange beige. DT_LIGHTMAP_SCALE (DTLightmap.cginc) sets the brightness.
+                    half3 lightmap = DT_LIGHTMAP_SCALE * UNITY_SAMPLE_TEX2D(unity_Lightmap, i.uv1).rgb;
 
                     // Combine base with lightmap
                     half3 color = baseColor.rgb * (1.0 * lightmap) * i.color.rgb;

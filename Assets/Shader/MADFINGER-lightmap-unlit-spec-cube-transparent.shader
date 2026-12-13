@@ -17,6 +17,7 @@ Shader "MADFINGER/Environment/Cubemap specular + Lightmap - transparent" {
 			Blend SrcAlpha OneMinusSrcAlpha
 
 			CGPROGRAM
+			#include "DTLightmap.cginc"
             #pragma vertex vert
             #pragma fragment frag
 
@@ -58,7 +59,7 @@ Shader "MADFINGER/Environment/Cubemap specular + Lightmap - transparent" {
                 float4 tmpvar_3;
                 tmpvar_3 = tex2D (_TransparencyMaskTex, i.uv);
                 c_1.xyz = (tmpvar_2.xyz * tmpvar_3.xyz);
-                c_1.xyz = (c_1.xyz * (2.0 * UNITY_SAMPLE_TEX2D (unity_Lightmap, i.uv1).xyz));
+                c_1.xyz = (c_1.xyz * (DT_LIGHTMAP_SCALE * UNITY_SAMPLE_TEX2D (unity_Lightmap, i.uv1).xyz));
                 c_1.w = tmpvar_3.w;
                 return c_1;
             }

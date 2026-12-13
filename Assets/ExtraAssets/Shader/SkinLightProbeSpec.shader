@@ -20,6 +20,7 @@
                 Tags { "LightMode" = "ForwardBase" }
 
                 CGPROGRAM
+                #include "../../Shader/DTLightmap.cginc"
                 #pragma vertex vert
                 #pragma fragment frag
                 #pragma target 2.0
@@ -149,6 +150,7 @@
                     half3 finalColor = diffuseAlbedo.rgb * lighting;// + glossboost * 0.25;
                     finalColor +=  glossboost * lerp(0.125, 0.5, diffuseAlbedo.a) * lighting; //specular +
 
+                    finalColor *= DT_PROBE_SCALE;
                     UNITY_APPLY_FOG(i.fogCoord, finalColor);
 
                     return half4(finalColor, 1.0);

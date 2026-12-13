@@ -14,6 +14,7 @@ Shader "MADFINGER/Environment/Cubemap specular + Lightmap + Normal" {
             Pass {
                 Tags { "LIGHTMODE" = "ForwardBase" "RenderType" = "Opaque" }
                 CGPROGRAM
+                #include "../../Shader/DTLightmap.cginc"
                 #pragma vertex vert
                 #pragma fragment frag
                 #pragma multi_compile_fog
@@ -94,7 +95,9 @@ Shader "MADFINGER/Environment/Cubemap specular + Lightmap + Normal" {
                     half4 baseColor = tex2D(_MainTex, i.uv);
 
                     // Decode lightmap
-                    half3 lightmap = DecodeLightmap(UNITY_SAMPLE_TEX2D(unity_Lightmap, i.uv1));
+                    // The levels' lightmaps are the original game's, read raw: DecodeLightmap() takes a square root on the Vita
+                    // (UNITY_FORCE_LINEAR_READ_FOR_RGBM), which turned orange beige. DT_LIGHTMAP_SCALE (DTLightmap.cginc) sets the brightness.
+                    half3 lightmap = DT_LIGHTMAP_SCALE * UNITY_SAMPLE_TEX2D(unity_Lightmap, i.uv1).rgb;
 
                     // Apply lightmap to base color
                     half3 color = baseColor.rgb * (1.0 * lightmap);

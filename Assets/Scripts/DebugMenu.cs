@@ -149,4 +149,17 @@ public class DebugMenu : MonoBehaviour {
             ppi.AddExperience(needed);
         }
     }
+
+    // A/B test of the restored screen effects (VitaPostFx): all on -> bloom off -> composer off -> all off (flares too)
+    public void CyclePostFx()
+    {
+        VitaPostFx.CycleMode();
+        UnityEngine.EventSystems.EventSystem events = UnityEngine.EventSystems.EventSystem.current;
+        GameObject button = events != null ? events.currentSelectedGameObject : null;
+        TMPro.TMP_Text label = button != null ? button.GetComponentInChildren<TMPro.TMP_Text>() : null;
+        if (label != null)
+        {
+            label.text = "Post FX: " + VitaPostFx.ModeName;
+        }
+    }
 }

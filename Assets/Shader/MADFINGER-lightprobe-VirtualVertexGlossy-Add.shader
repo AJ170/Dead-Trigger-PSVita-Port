@@ -67,6 +67,7 @@ SubShader {
 
 	Pass {
 		CGPROGRAM
+		#include "DTLightmap.cginc"
 		#pragma vertex vert
 		#pragma fragment frag
 		#pragma fragmentoption ARB_precision_hint_fastest		
@@ -76,6 +77,7 @@ SubShader {
 
 			c.rgb *= i.SHLighting;
 			c.rgb += i.spec.rgb * c.a;
+			c.rgb *= DT_PROBE_SCALE;
 			
 			return c;
 		}

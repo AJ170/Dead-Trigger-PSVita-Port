@@ -1,131 +1,51 @@
 using UnityEngine;
 
+// The final mission's poison gas (bunkr_2b, "GobBloodEffect": a scripted event turns the object on
+// and SpawnGobEffectBlood calls SpawnBlood every 1.5 s from then on). The original drew it with the
+// WaterDroplets simulation, which the Vita port removed, so the poison showed nothing on screen.
+// It now puts goo blobs on the ScreenDrops HUD rain overlay: the sheen shader below Ultra, the
+// refraction image effect on Ultra.
 [AddComponentMenu("Weapons/GobEffectBlood")]
 public class GobEffectBlood : MonoBehaviour
 {
-	//private WaterDroplets m_WaterDroplets;
+	[Tooltip("Goo colour. Alpha = strength: how opaque the blobs are, and on Ultra how strongly they tint the view")]
+	public Color m_GooColor = new Color(0.85f, 0.16f, 0.24f, 0.7f);
 
-	private float m_OriginalVelocityScale = 1f;
+	[Tooltip("Blobs per splash (one splash every 1.5 s)")]
+	public int m_BlobsPerSplash = 4;
 
-	private float m_OriginalEvaporationRate;
+	[Tooltip("How far a splash's blobs scatter, as a fraction of the screen")]
+	public float m_SplashSpread = 0.5f;
 
-	private Color m_OriginalDropletsColor = new Color(0f, 0f, 0f, 0f);
+	[Tooltip("Blob width range (x = min, y = max), in screen-drop units: 0.26 is the biggest rain drop")]
+	public Vector2 m_BlobSize = new Vector2(0.1f, 0.28f);
 
-	private bool m_DropletsActiveInPrevFrame;
+	[Tooltip("Blob lifetime range in seconds (x = min, y = max)")]
+	public Vector2 m_BlobDuration = new Vector2(4f, 6f);
 
-	private bool m_BloodMode;
+	[Tooltip("How fast blobs slide down the screen (x = min, y = max). Rain drops do roughly 0.2 to 0.45")]
+	public Vector2 m_BlobSlideSpeed = new Vector2(0.01f, 0.04f);
 
-	public Color m_BloodColor = Color.red * 0.7f;
-
-	private void Start()
-	{
-		if ((bool)Camera.main)
-		{
-			/*m_WaterDroplets = Camera.main.GetComponent<WaterDroplets>();
-			if ((bool)m_WaterDroplets)
-			{
-				GetOriginalWaterDropletsParams();
-			}*/
-		}
-	}
-
-	private void Update()
-	{
-		/*if ((bool)m_WaterDroplets)
-		{
-			bool flag = m_WaterDroplets.NumActiveDroplets() > 0;
-			if (!flag && m_DropletsActiveInPrevFrame)
-			{
-				ConfigureDropletsForDroplets();
-			}
-			m_DropletsActiveInPrevFrame = flag;
-		}*/
-	}
-
+	// bloodNormPos is 0..1 screen coordinates, as SpawnGobEffectBlood passes it.
 	public void SpawnBlood(Vector2 bloodNormPos)
 	{
-		/*if (!m_WaterDroplets)
+		ScreenDrops drops = ScreenDrops.EnsureInstance();
+		if (drops == null)
 		{
 			return;
-		}*/
-		ConfigureDropletsForBlood();
-		int num = 4;
-		float num2 = 0.5f;
-		float num3 = 1.5f;
+		}
+		float half = m_SplashSpread * 0.5f;
 		Vector2 pos = default(Vector2);
-		for (int i = 0; i < num; i++)
+		for (int i = 0; i < m_BlobsPerSplash; i++)
 		{
-			pos.x = bloodNormPos.x + Random.Range((0f - num2) * 0.5f, num2 * 0.5f);
-			pos.y = bloodNormPos.y + Random.Range((0f - num2) * 0.5f, num2 * 0.5f);
-			if (!(pos.x < 0f) && !(pos.x > 1f) && !(pos.y < 0f) && !(pos.y > 1f))
+			pos.x = bloodNormPos.x + Random.Range(0f - half, half);
+			pos.y = bloodNormPos.y + Random.Range(0f - half, half);
+			if (pos.x < 0f || pos.x > 1f || pos.y < 0f || pos.y > 1f)
 			{
-				//m_WaterDroplets.AddMass(pos, Random.Range(0.05f, 0.15f), Random.Range(0.25f, 1f) * num3);
+				continue;
 			}
+			// 0..1 -> NDC. Splash centres are random, so which way y runs doesn't matter here.
+			drops.SpawnGoo(pos * 2f - Vector2.one, Random.Range(m_BlobSize.x, m_BlobSize.y), Random.Range(m_BlobDuration.x, m_BlobDuration.y), Random.Range(m_BlobSlideSpeed.x, m_BlobSlideSpeed.y), m_GooColor);
 		}
-	}
-
-	public bool CleanBlood(Vector2 bloodNormPos, Vector2 normDelta)
-	{
-		/*if (!m_BloodMode || !m_WaterDroplets || m_WaterDroplets.NumActiveDroplets() == 0)
-		{
-			return false;
-		}*/
-		float num = 0.08f;
-		int num2 = 1 + (int)(normDelta.magnitude / num);
-		Vector2 vector = normDelta / num2;
-		float num3 = -4f;
-		for (int i = 0; i < num2; i++)
-		{
-			Vector2 pos = bloodNormPos - i * vector;
-			if (!(pos.x < 0f) && !(pos.x > 1f) && !(pos.y < 0f) && !(pos.y > 1f))
-			{
-				//m_WaterDroplets.AddMass(pos, num, Random.Range(0.8f, 1f) * num3);
-			}
-		}
-		return true;
-	}
-
-	private void ConfigureDropletsForBlood()
-	{
-		if (!m_BloodMode)
-		{
-			m_BloodMode = true;
-			/*if ((bool)m_WaterDroplets)
-			{
-				m_WaterDroplets.SetVelocityScale(0.025f);
-				m_WaterDroplets.SetEvaporationRate(0.65f);
-			}*/
-			if ((bool)MFRefractionEffects.Instance)
-			{
-				MFRefractionEffects.Instance.SetDropletsColor(m_BloodColor);
-			}
-		}
-	}
-
-	private void ConfigureDropletsForDroplets()
-	{
-		m_BloodMode = false;
-		/*if ((bool)m_WaterDroplets)
-		{
-			m_WaterDroplets.SetVelocityScale(m_OriginalVelocityScale);
-			m_WaterDroplets.SetEvaporationRate(m_OriginalEvaporationRate);
-		}*/
-		if ((bool)MFRefractionEffects.Instance)
-		{
-			MFRefractionEffects.Instance.SetDropletsColor(m_OriginalDropletsColor);
-		}
-	}
-
-	private void GetOriginalWaterDropletsParams()
-	{
-		/*if ((bool)m_WaterDroplets)
-		{
-			m_OriginalVelocityScale = m_WaterDroplets.GetVelocityScale();
-			m_OriginalEvaporationRate = m_WaterDroplets.GetEvaporationRate();
-		}*/
-	}
-
-	private void OnGUI()
-	{
 	}
 }

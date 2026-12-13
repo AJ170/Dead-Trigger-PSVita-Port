@@ -10,6 +10,7 @@ Shader "MADFINGER/Environment/Lightmap + emissivity" {
 			Tags { "LIGHTMODE"="ForwardBase" "RenderType"="Opaque" }
 
 			CGPROGRAM
+			#include "DTLightmap.cginc"
             #pragma vertex vert
             #pragma fragment frag
 
@@ -47,7 +48,7 @@ Shader "MADFINGER/Environment/Lightmap + emissivity" {
                 tmpvar_2 = tex2D (_MainTex, i.uv);
                 c_1.w = tmpvar_2.w;
                 float3 tmpvar_3;
-                tmpvar_3 = (2.0 * UNITY_SAMPLE_TEX2D (unity_Lightmap, i.uv1).xyz);
+                tmpvar_3 = (DT_LIGHTMAP_SCALE * UNITY_SAMPLE_TEX2D (unity_Lightmap, i.uv1).xyz);
                 float3 tmpvar_4;
                 tmpvar_4 = (tmpvar_2.xyz * (tmpvar_3 + (tmpvar_2.www * _Emissivity)));
                 c_1.xyz = tmpvar_4;

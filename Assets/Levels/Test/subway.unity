@@ -525,6 +525,7 @@ GameObject:
   serializedVersion: 5
   m_Component:
   - component: {fileID: 990}
+  - component: {fileID: 2144060894}
   m_Layer: 0
   m_Name: flara
   m_TagString: Untagged
@@ -8566,6 +8567,7 @@ GameObject:
   serializedVersion: 5
   m_Component:
   - component: {fileID: 1463}
+  - component: {fileID: 2144060895}
   m_Layer: 0
   m_Name: flara
   m_TagString: Untagged
@@ -9201,6 +9203,7 @@ GameObject:
   serializedVersion: 5
   m_Component:
   - component: {fileID: 1501}
+  - component: {fileID: 2144060887}
   m_Layer: 0
   m_Name: flara
   m_TagString: Untagged
@@ -9318,6 +9321,7 @@ GameObject:
   serializedVersion: 5
   m_Component:
   - component: {fileID: 1508}
+  - component: {fileID: 2144060891}
   m_Layer: 0
   m_Name: flara
   m_TagString: Untagged
@@ -10964,6 +10968,7 @@ GameObject:
   serializedVersion: 5
   m_Component:
   - component: {fileID: 1606}
+  - component: {fileID: 2144060896}
   m_Layer: 0
   m_Name: flara
   m_TagString: Untagged
@@ -11099,6 +11104,7 @@ GameObject:
   serializedVersion: 5
   m_Component:
   - component: {fileID: 1614}
+  - component: {fileID: 2144060892}
   m_Layer: 0
   m_Name: flara
   m_TagString: Untagged
@@ -11213,6 +11219,7 @@ GameObject:
   serializedVersion: 5
   m_Component:
   - component: {fileID: 1621}
+  - component: {fileID: 2144060885}
   m_Layer: 0
   m_Name: flara
   m_TagString: Untagged
@@ -11979,6 +11986,7 @@ GameObject:
   serializedVersion: 5
   m_Component:
   - component: {fileID: 1667}
+  - component: {fileID: 2144060890}
   m_Layer: 0
   m_Name: flara
   m_TagString: Untagged
@@ -12274,6 +12282,7 @@ GameObject:
   serializedVersion: 5
   m_Component:
   - component: {fileID: 1684}
+  - component: {fileID: 2144060893}
   m_Layer: 0
   m_Name: flara
   m_TagString: Untagged
@@ -12824,6 +12833,7 @@ GameObject:
   serializedVersion: 5
   m_Component:
   - component: {fileID: 1717}
+  - component: {fileID: 2144060888}
   m_Layer: 0
   m_Name: flara
   m_TagString: Untagged
@@ -14753,6 +14763,7 @@ GameObject:
   serializedVersion: 5
   m_Component:
   - component: {fileID: 1832}
+  - component: {fileID: 2144060886}
   m_Layer: 0
   m_Name: flara
   m_TagString: Untagged
@@ -15142,6 +15153,7 @@ GameObject:
   serializedVersion: 5
   m_Component:
   - component: {fileID: 1855}
+  - component: {fileID: 2144060897}
   m_Layer: 0
   m_Name: flara
   m_TagString: Untagged
@@ -15912,6 +15924,7 @@ GameObject:
   serializedVersion: 5
   m_Component:
   - component: {fileID: 1901}
+  - component: {fileID: 2144060889}
   m_Layer: 0
   m_Name: flara
   m_TagString: Untagged
@@ -29611,7 +29624,7 @@ MeshRenderer:
   m_PrefabParentObject: {fileID: 0}
   m_PrefabInternal: {fileID: 0}
   m_GameObject: {fileID: 31}
-  m_Enabled: 1
+  m_Enabled: 0
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_DynamicOccludee: 1
@@ -101980,3 +101993,198 @@ MeshFilter:
   m_PrefabInternal: {fileID: 0}
   m_GameObject: {fileID: 2144060881}
   m_Mesh: {fileID: 4300000, guid: a6cfcd6f125d872449612376ffdb2e06, type: 2}
+--- !u!123 &2144060885
+LensFlare:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 665}
+  m_Enabled: 1
+  m_Flare: {fileID: 12100000, guid: 1648f613770323f4c825cd3bbf9d0ef4, type: 2}
+  m_Color: {r: 1, g: 0.98330027, b: 0.70149255, a: 1}
+  m_Brightness: 1.3
+  m_FadeSpeed: 3
+  m_IgnoreLayers:
+    serializedVersion: 2
+    m_Bits: 3862
+  m_Directional: 0
+--- !u!123 &2144060886
+LensFlare:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 876}
+  m_Enabled: 1
+  m_Flare: {fileID: 12100000, guid: 1648f613770323f4c825cd3bbf9d0ef4, type: 2}
+  m_Color: {r: 1, g: 0.98330027, b: 0.70149255, a: 1}
+  m_Brightness: 1.3
+  m_FadeSpeed: 3
+  m_IgnoreLayers:
+    serializedVersion: 2
+    m_Bits: 3862
+  m_Directional: 0
+--- !u!123 &2144060887
+LensFlare:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 545}
+  m_Enabled: 1
+  m_Flare: {fileID: 12100000, guid: 1648f613770323f4c825cd3bbf9d0ef4, type: 2}
+  m_Color: {r: 1, g: 0.98330027, b: 0.70149255, a: 1}
+  m_Brightness: 1.3
+  m_FadeSpeed: 3
+  m_IgnoreLayers:
+    serializedVersion: 2
+    m_Bits: 3862
+  m_Directional: 0
+--- !u!123 &2144060888
+LensFlare:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 761}
+  m_Enabled: 1
+  m_Flare: {fileID: 12100000, guid: 1648f613770323f4c825cd3bbf9d0ef4, type: 2}
+  m_Color: {r: 1, g: 0.98330027, b: 0.70149255, a: 1}
+  m_Brightness: 1
+  m_FadeSpeed: 3
+  m_IgnoreLayers:
+    serializedVersion: 2
+    m_Bits: 3862
+  m_Directional: 0
+--- !u!123 &2144060889
+LensFlare:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 945}
+  m_Enabled: 1
+  m_Flare: {fileID: 12100000, guid: 1648f613770323f4c825cd3bbf9d0ef4, type: 2}
+  m_Color: {r: 1, g: 0.98330027, b: 0.70149255, a: 1}
+  m_Brightness: 1
+  m_FadeSpeed: 3
+  m_IgnoreLayers:
+    serializedVersion: 2
+    m_Bits: 3862
+  m_Directional: 0
+--- !u!123 &2144060890
+LensFlare:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 711}
+  m_Enabled: 1
+  m_Flare: {fileID: 12100000, guid: 1648f613770323f4c825cd3bbf9d0ef4, type: 2}
+  m_Color: {r: 0.5803921, g: 1, b: 0.96142876, a: 1}
+  m_Brightness: 1.3
+  m_FadeSpeed: 3
+  m_IgnoreLayers:
+    serializedVersion: 2
+    m_Bits: 3862
+  m_Directional: 0
+--- !u!123 &2144060891
+LensFlare:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 552}
+  m_Enabled: 1
+  m_Flare: {fileID: 12100000, guid: 1648f613770323f4c825cd3bbf9d0ef4, type: 2}
+  m_Color: {r: 1, g: 0.98330027, b: 0.70149255, a: 1}
+  m_Brightness: 1.2
+  m_FadeSpeed: 3
+  m_IgnoreLayers:
+    serializedVersion: 2
+    m_Bits: 3862
+  m_Directional: 0
+--- !u!123 &2144060892
+LensFlare:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 658}
+  m_Enabled: 1
+  m_Flare: {fileID: 12100000, guid: 1648f613770323f4c825cd3bbf9d0ef4, type: 2}
+  m_Color: {r: 1, g: 0.98330027, b: 0.70149255, a: 1}
+  m_Brightness: 1
+  m_FadeSpeed: 3
+  m_IgnoreLayers:
+    serializedVersion: 2
+    m_Bits: 3862
+  m_Directional: 0
+--- !u!123 &2144060893
+LensFlare:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 728}
+  m_Enabled: 1
+  m_Flare: {fileID: 12100000, guid: 1648f613770323f4c825cd3bbf9d0ef4, type: 2}
+  m_Color: {r: 0.5803921, g: 1, b: 0.96142876, a: 1}
+  m_Brightness: 1.3
+  m_FadeSpeed: 3
+  m_IgnoreLayers:
+    serializedVersion: 2
+    m_Bits: 3862
+  m_Directional: 0
+--- !u!123 &2144060894
+LensFlare:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 34}
+  m_Enabled: 1
+  m_Flare: {fileID: 12100000, guid: 6131a981d41d81f458ac5dbff65f6631, type: 2}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Brightness: 1.5
+  m_FadeSpeed: 3
+  m_IgnoreLayers:
+    serializedVersion: 2
+    m_Bits: 3862
+  m_Directional: 0
+--- !u!123 &2144060895
+LensFlare:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 507}
+  m_Enabled: 1
+  m_Flare: {fileID: 12100000, guid: 1648f613770323f4c825cd3bbf9d0ef4, type: 2}
+  m_Color: {r: 1, g: 0.98330027, b: 0.70149255, a: 1}
+  m_Brightness: 1
+  m_FadeSpeed: 3
+  m_IgnoreLayers:
+    serializedVersion: 2
+    m_Bits: 3862
+  m_Directional: 0
+--- !u!123 &2144060896
+LensFlare:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 650}
+  m_Enabled: 1
+  m_Flare: {fileID: 12100000, guid: 1648f613770323f4c825cd3bbf9d0ef4, type: 2}
+  m_Color: {r: 0.5803921, g: 1, b: 0.96142876, a: 1}
+  m_Brightness: 1.3
+  m_FadeSpeed: 3
+  m_IgnoreLayers:
+    serializedVersion: 2
+    m_Bits: 3862
+  m_Directional: 0
+--- !u!123 &2144060897
+LensFlare:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 899}
+  m_Enabled: 1
+  m_Flare: {fileID: 12100000, guid: 1648f613770323f4c825cd3bbf9d0ef4, type: 2}
+  m_Color: {r: 0.5803921, g: 1, b: 0.96142876, a: 1}
+  m_Brightness: 1.3
+  m_FadeSpeed: 3
+  m_IgnoreLayers:
+    serializedVersion: 2
+    m_Bits: 3862
+  m_Directional: 0

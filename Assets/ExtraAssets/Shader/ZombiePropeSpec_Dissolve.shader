@@ -28,6 +28,7 @@
 
             	Blend SrcAlpha OneMinusSrcAlpha
                 CGPROGRAM
+                #include "../../Shader/DTLightmap.cginc"
                 #pragma vertex vert
                 #pragma fragment frag
                 //#pragma target 2.0
@@ -173,6 +174,7 @@
                     finalColor += specular;
                     //finalColor = glossboost * _ProbeApply;
 
+                    finalColor *= DT_PROBE_SCALE;
                     UNITY_APPLY_FOG(i.fogCoord, finalColor);
 
                     half dissolveEdge = 1.0 - saturate((noiseTex.x - i.fxProgress) * 4.0);

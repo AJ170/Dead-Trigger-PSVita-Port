@@ -11,6 +11,7 @@ Shader "Vita/Environment/Unlit Transparent with Lightmap" {
 
             Pass {
                 CGPROGRAM
+                #include "DTLightmap.cginc"
                 #pragma vertex vert
                 #pragma fragment frag
                 #pragma target 3.0
@@ -48,13 +49,12 @@ Shader "Vita/Environment/Unlit Transparent with Lightmap" {
                     half4 color = tex2D(_MainTex, i.uv);
 
                     // Sample and decode lightmap
-                    half3 lightmap = DecodeLightmap(UNITY_SAMPLE_TEX2D(unity_Lightmap, i.uv1));
-#if defined(SHADER_API_PSP2)
-    lightmap *= 0.4;
-#endif
+                    // The levels' lightmaps are the original game's, read raw: DecodeLightmap() takes a square root on the Vita
+                    // (UNITY_FORCE_LINEAR_READ_FOR_RGBM), which turned orange beige. DT_LIGHTMAP_SCALE (DTLightmap.cginc) sets the brightness.
+                    half3 lightmap = UNITY_SAMPLE_TEX2D(unity_Lightmap, i.uv1).rgb;
 
                     // Apply lightmap with 2x multiplier
-                    color.rgb *= (2.0 * lightmap);
+                    color.rgb *= (DT_LIGHTMAP_SCALE * lightmap);
                     UNITY_APPLY_FOG(i.fogCoord, color);
                     return color;
                 }

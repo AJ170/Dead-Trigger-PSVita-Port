@@ -18,6 +18,7 @@ Shader "MADFINGER/Environment/Virtual Gloss Per-Vertex Additive AlphaKeyed (Supp
 			Blend SrcAlpha OneMinusSrcAlpha
 
 			CGPROGRAM
+			#include "DTLightmap.cginc"
             #pragma vertex vert
             #pragma fragment frag
             
@@ -74,7 +75,7 @@ Shader "MADFINGER/Environment/Virtual Gloss Per-Vertex Additive AlphaKeyed (Supp
                 tmpvar_2 = tex2D (_MainTex, i.uv);
                 c_1.w = tmpvar_2.w;
                 c_1.xyz = (tmpvar_2.xyz + (i.uv2.xyz * tmpvar_2.w));
-                c_1.xyz = (c_1.xyz * (2.0 * UNITY_SAMPLE_TEX2D (unity_Lightmap, i.uv1).xyz));
+                c_1.xyz = (c_1.xyz * (DT_LIGHTMAP_SCALE * UNITY_SAMPLE_TEX2D (unity_Lightmap, i.uv1).xyz));
                 return c_1;
             }
             ENDCG

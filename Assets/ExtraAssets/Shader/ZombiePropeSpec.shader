@@ -20,6 +20,7 @@
                 Tags { "LightMode" = "ForwardBase" }
 
                 CGPROGRAM
+                #include "../../Shader/DTLightmap.cginc"
                 #pragma vertex vert
                 #pragma fragment frag
                 #pragma target 2.0
@@ -147,6 +148,7 @@
                     finalColor += specular;
                     //finalColor = glossboost * _ProbeApply;
 
+                    finalColor *= DT_PROBE_SCALE;
                     UNITY_APPLY_FOG(i.fogCoord, finalColor);
 
                     return half4(finalColor, 1.0) + _ScreenTint;

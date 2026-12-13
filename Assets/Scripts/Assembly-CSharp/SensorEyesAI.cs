@@ -101,17 +101,7 @@ public class SensorEyesAI : SensorBase
             return;
         }
 
-        if (!bb.ActionPointOn)
-        {
-            if (num < bb.WeaponRange)
-                ws.SetWSProperty(E_PropKey.InWeaponRange, true);
-
-            if (num < bb.ContestRange)
-                ws.SetWSProperty(E_PropKey.InContestRange, true);
-        }
-
         toEnemy.Normalize();
-        SendSeeEvent(MyEnemy);
 
         int layerMask = ~(ObjectLayerMask.IgnoreRaycast
             | ObjectLayerMask.Player
@@ -121,6 +111,22 @@ public class SensorEyesAI : SensorBase
         RaycastHit hitInfo;
         bool hasLOS = !Physics.Raycast(
             base.Owner.EyePosition, toEnemy, out hitInfo, num, layerMask);
+
+        if (!bb.ActionPointOn)
+        {
+            // Melee and grab need a clear line to the player, so zombies
+            // stuck behind a wall can't hit through it. Attacking a
+            // destructible object keeps the original distance-only check.
+            bool canReach = hasLOS || ws.GetWSProperty(E_PropKey.DestroyObject).GetBool();
+
+            if (num < bb.WeaponRange && canReach)
+                ws.SetWSProperty(E_PropKey.InWeaponRange, true);
+
+            if (num < bb.ContestRange && hasLOS)
+                ws.SetWSProperty(E_PropKey.InContestRange, true);
+        }
+
+        SendSeeEvent(MyEnemy);
 
         if (ws.GetWSProperty(E_PropKey.SeeEnemy).GetBool())
         {

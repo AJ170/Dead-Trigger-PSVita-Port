@@ -34,7 +34,9 @@ Shader "MADFINGER/FX/ScreenDropsSheen Normal-Map Driven"
 			Cull Off
 			Lighting Off
 			Fog { Color(0, 0, 0, 0) }
-			Blend One One
+			// Premultiplied alpha. Water drops output alpha 0, which makes this exactly the
+			// additive One One they always used; poison goo uses the alpha to cover the scene.
+			Blend One OneMinusSrcAlpha
 
 			CGPROGRAM
 			#pragma vertex vert
@@ -79,8 +81,11 @@ Shader "MADFINGER/FX/ScreenDropsSheen Normal-Map Driven"
 			{
 				v2f o;
 
-				// Emit clip space directly
-				o.pos = float4(v.vertex.x, -(v.vertex.y) * _FlipY, 0.0, 1.0);
+				// Emit clip space directly. _ProjectionParams.x is -1 when the camera draws into a flipped target (a
+				// render texture on the Vita and Direct3D, the editor's game view) and 1 on the screen: the same signs
+				// _FlipY used to carry (editor -y, Vita screen +y), and also right when VitaFrameComposer has the world
+				// camera draw into its own texture. _FlipY is no longer used.
+				o.pos = float4(v.vertex.x, v.vertex.y * _ProjectionParams.x, 0.0, 1.0);
 
 				// Local drop coordinates (-1..1) — used as normal map UV
 				o.local = v.uv.xy;
@@ -111,9 +116,13 @@ Shader "MADFINGER/FX/ScreenDropsSheen Normal-Map Driven"
 				float2 normalUV = i.bumpUV;
 				float4 normalSample = tex2D(_BumpMap, normalUV);
 
-				// Unpack normal and apply strength
+				// Vertex colour (ScreenDrops): water drop = per-drop shade in rgb, alpha 0.
+				// Goo blob = goo colour in rgb, goo opacity in alpha.
+				float isGoo = saturate(i.color.a * 1000.0);
+
+				// Unpack normal and apply strength (a water drop's shade scales it; goo uses a fixed 0.8)
 				float3 n = UnpackNormal(normalSample);
-				n.xy *= _BumpStrength * i.color;
+				n.xy *= _BumpStrength * lerp(i.color.rg, float2(0.8, 0.8), isGoo);
 				n = normalize(n);
 
 				// ===== ALPHA FROM NORMAL MAP =====
@@ -142,7 +151,12 @@ Shader "MADFINGER/FX/ScreenDropsSheen Normal-Map Driven"
 				fixed3 body = _Color.rgb * a;
 				//return i.color;
 
-				return fixed4(specCube * normalSample.a * fade);
+				// Goo (poison / vomit, ScreenDrops.SpawnGoo): a translucent coloured body under the
+				// same reflections, holding full strength for most of its life before fading.
+				// Water drops have vertex alpha 0, so goo = 0 and they render as before.
+				float goo = i.color.a * mapAlpha * saturate(i.intensity * 2.5);
+				fixed3 spec = specCube.rgb * mapAlpha * fade;
+				return fixed4(spec + i.color.rgb * goo, goo);
 
 				//return fixed4(body, a);
 				//fixed3 add = (_SpecColor2.rgb) * fade * mapAlpha;

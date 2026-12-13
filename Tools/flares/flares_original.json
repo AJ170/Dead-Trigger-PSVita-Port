@@ -1,0 +1,6614 @@
+[
+ {
+  "file": "level1",
+  "path": "slot_machine/flara",
+  "pos": [
+   0.0313,
+   -8.4834,
+   -0.1798
+  ],
+  "go_active": true,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 2,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.7799811959266663,
+   "b": 0.5373134613037109,
+   "a": 1.0
+  },
+  "brightness": 0.6000000238418579,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level1",
+  "path": "slot_machine/flara",
+  "pos": [
+   0.2876,
+   -9.0974,
+   -0.4104
+  ],
+  "go_active": true,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 2,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 0.8432835936546326,
+   "g": 0.0,
+   "b": 0.40689927339553833,
+   "a": 1.0
+  },
+  "brightness": 1.0,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level1",
+  "path": "slot_machine/flara",
+  "pos": [
+   0.2467,
+   -8.9758,
+   -0.0158
+  ],
+  "go_active": true,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 2,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 0.8283581733703613,
+   "g": 0.0,
+   "b": 0.15640339255332947,
+   "a": 1.0
+  },
+  "brightness": 1.0,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level1",
+  "path": "slot_machine/flara",
+  "pos": [
+   0.1023,
+   -8.154,
+   -0.0118
+  ],
+  "go_active": true,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 2,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.5373134613037109,
+   "b": 0.8369219899177551,
+   "a": 1.0
+  },
+  "brightness": 1.2000000476837158,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level1",
+  "path": "slot_machine/flara",
+  "pos": [
+   0.1023,
+   -7.8273,
+   0.0518
+  ],
+  "go_active": true,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 2,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 0.8432835936546326,
+   "g": 0.0,
+   "b": 0.40689927339553833,
+   "a": 1.0
+  },
+  "brightness": 1.0,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level1",
+  "path": "slot_machine/flara",
+  "pos": [
+   0.2876,
+   -9.0996,
+   0.3857
+  ],
+  "go_active": true,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 2,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.44029849767684937,
+   "b": 0.7103644013404846,
+   "a": 1.0
+  },
+  "brightness": 1.2000000476837158,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level1",
+  "path": "slot_machine/flara",
+  "pos": [
+   0.0313,
+   -8.4834,
+   -0.0017
+  ],
+  "go_active": true,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 2,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.7799811959266663,
+   "b": 0.5373134613037109,
+   "a": 1.0
+  },
+  "brightness": 0.6000000238418579,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level1",
+  "path": "slot_machine/flara",
+  "pos": [
+   0.0313,
+   -8.4834,
+   0.1677
+  ],
+  "go_active": true,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 2,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.7799811959266663,
+   "b": 0.5373134613037109,
+   "a": 1.0
+  },
+  "brightness": 0.6000000238418579,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level10",
+  "path": "!flares/flares_3_hala/flara_green",
+  "pos": [
+   5.6165,
+   3.6258,
+   39.4813
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 4,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 0.06997308135032654,
+   "g": 0.6868277192115784,
+   "b": 0.7137255072593689,
+   "a": 1.0
+  },
+  "brightness": 1.0,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level10",
+  "path": "!flares/flares_3_hala/flara_green",
+  "pos": [
+   -15.0326,
+   3.6258,
+   36.9208
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 4,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 0.06997308135032654,
+   "g": 0.6868277192115784,
+   "b": 0.7137255072593689,
+   "a": 1.0
+  },
+  "brightness": 1.0,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level10",
+  "path": "!flares/flares_4_schodiste/flara",
+  "pos": [
+   -14.3771,
+   0.8692,
+   80.607
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 4,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9009776711463928,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.2999999523162842,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level10",
+  "path": "!flares/flares_4_schodiste/flara",
+  "pos": [
+   -7.8228,
+   3.646,
+   67.5702
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 4,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9009776711463928,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.2999999523162842,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level10",
+  "path": "!flares/flares_1_lift/flara",
+  "pos": [
+   -3.1444,
+   3.6936,
+   15.4074
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 4,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9009776711463928,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.2999999523162842,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level10",
+  "path": "!flares/flares_4_schodiste/flara",
+  "pos": [
+   -14.192,
+   3.646,
+   67.5702
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 4,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9009776711463928,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.2999999523162842,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level10",
+  "path": "!flares/flares_3_hala/flara_green",
+  "pos": [
+   -6.4737,
+   -1.8886,
+   68.9542
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 4,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 0.0,
+   "g": 0.7137255072593689,
+   "b": 0.6836538910865784,
+   "a": 1.0
+  },
+  "brightness": 1.2000000476837158,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level10",
+  "path": "!flares/flares_3_hala/flara",
+  "pos": [
+   -0.0161,
+   3.6226,
+   37.9049
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 4,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9009776711463928,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.2999999523162842,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level10",
+  "path": "!flares/flares_2_chodba/flara",
+  "pos": [
+   -21.0318,
+   3.6936,
+   24.4629
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 4,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9009776711463928,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.5,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level10",
+  "path": "!flares/flares_4_schodiste/flara",
+  "pos": [
+   -14.193,
+   -1.8233,
+   67.4395
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 4,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.3363591730594635,
+   "b": 0.09411764144897461,
+   "a": 1.0
+  },
+  "brightness": 1.2999999523162842,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level10",
+  "path": "!flares/flares_3_hala/flara",
+  "pos": [
+   -21.709,
+   3.6226,
+   36.854
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 4,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9009776711463928,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.0,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level10",
+  "path": "!flares/flares_3_hala/flara",
+  "pos": [
+   -7.7903,
+   3.6226,
+   36.854
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 4,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9009776711463928,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.2999999523162842,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level10",
+  "path": "!flares/flares_4_schodiste/flara",
+  "pos": [
+   -10.9672,
+   -1.8233,
+   67.4395
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 4,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.3363591730594635,
+   "b": 0.09411764144897461,
+   "a": 1.0
+  },
+  "brightness": 1.2999999523162842,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level10",
+  "path": "!flares/slunce/slunce",
+  "pos": [
+   -74.9603,
+   25.5074,
+   38.2437
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun",
+  "flare_ref": {
+   "m_FileID": 15,
+   "m_PathID": 24
+  },
+  "color": {
+   "r": 1.0,
+   "g": 1.0,
+   "b": 1.0,
+   "a": 1.0
+  },
+  "brightness": 1.100000023841858,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level10",
+  "path": "!flares/flares_3_hala/flara_green",
+  "pos": [
+   -3.0181,
+   3.6258,
+   35.5546
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 4,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 0.5447760820388794,
+   "g": 0.8663777112960815,
+   "b": 1.0,
+   "a": 1.0
+  },
+  "brightness": 1.2999999523162842,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level10",
+  "path": "!flares/flares_3_hala/flara_green",
+  "pos": [
+   -15.5878,
+   3.6052,
+   68.9542
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 4,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 0.0,
+   "g": 0.7137255072593689,
+   "b": 0.6836538910865784,
+   "a": 1.0
+  },
+  "brightness": 1.2000000476837158,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level10",
+  "path": "!flares/flares_3_hala/flara_green",
+  "pos": [
+   5.6165,
+   3.6258,
+   45.4813
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 4,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 0.06997308135032654,
+   "g": 0.6868277192115784,
+   "b": 0.7137255072593689,
+   "a": 1.0
+  },
+  "brightness": 1.0,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level10",
+  "path": "!flares/flares_3_hala/flara_green",
+  "pos": [
+   5.6165,
+   3.6258,
+   51.4813
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 4,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 0.06997308135032654,
+   "g": 0.6868277192115784,
+   "b": 0.7137255072593689,
+   "a": 1.0
+  },
+  "brightness": 1.0,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level10",
+  "path": "!flares/flares_2_chodba/flara",
+  "pos": [
+   -14.9625,
+   3.6936,
+   29.5189
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 4,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9009776711463928,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.5,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level10",
+  "path": "!flares/flares_3_hala/flara_green",
+  "pos": [
+   -11.0096,
+   6.4173,
+   90.5793
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 4,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 0.0,
+   "g": 0.7137255072593689,
+   "b": 0.6836538910865784,
+   "a": 1.0
+  },
+  "brightness": 1.2000000476837158,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level10",
+  "path": "!flares/flares_4_schodiste/flara",
+  "pos": [
+   -0.3932,
+   3.646,
+   65.827
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 4,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9009776711463928,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.2999999523162842,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level10",
+  "path": "!flares/flares_4_schodiste/flara",
+  "pos": [
+   -11.0319,
+   3.646,
+   67.5702
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 4,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9009776711463928,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.2999999523162842,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level10",
+  "path": "!flares/flares_3_hala/flara",
+  "pos": [
+   -0.0161,
+   3.6226,
+   53.0126
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 4,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9009776711463928,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.2999999523162842,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level10",
+  "path": "!flares/flares_3_hala/flara",
+  "pos": [
+   -24.7205,
+   3.6226,
+   36.854
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 4,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9009776711463928,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.0,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level10",
+  "path": "!flares/slunce_schodiste/slunce_schodiste",
+  "pos": [
+   -17.8966,
+   26.786,
+   60.3313
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun_mall",
+  "flare_ref": {
+   "m_FileID": 8,
+   "m_PathID": 29
+  },
+  "color": {
+   "r": 1.0,
+   "g": 1.0,
+   "b": 1.0,
+   "a": 1.0
+  },
+  "brightness": 1.100000023841858,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level10",
+  "path": "!flares/flares_1_lift/flara",
+  "pos": [
+   -15.0164,
+   3.6936,
+   20.0685
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 4,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9009776711463928,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.100000023841858,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level10",
+  "path": "!flares/flares_4_schodiste/flara",
+  "pos": [
+   -11.0319,
+   0.8692,
+   80.607
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 4,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9009776711463928,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.2999999523162842,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level10",
+  "path": "!flares/flares_1_lift/flara",
+  "pos": [
+   -21.0896,
+   3.6936,
+   15.4336
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 4,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9009776711463928,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.100000023841858,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level10",
+  "path": "!flares/flares_2_chodba/flara",
+  "pos": [
+   -15.0565,
+   3.6936,
+   24.357
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 4,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9009776711463928,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.5,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level10",
+  "path": "!flares/flares_2_chodba/flara",
+  "pos": [
+   -22.1767,
+   3.6936,
+   29.6099
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 4,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9009776711463928,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.5,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level10",
+  "path": "!flares/flares_4_schodiste/flara",
+  "pos": [
+   -7.8888,
+   -1.8233,
+   67.4395
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 4,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.3363591730594635,
+   "b": 0.09411764144897461,
+   "a": 1.0
+  },
+  "brightness": 1.2999999523162842,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level10",
+  "path": "!flares/flares_3_hala/flara",
+  "pos": [
+   -27.8535,
+   3.6226,
+   36.854
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 4,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9009776711463928,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.0,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level10",
+  "path": "!flares/flares_1_lift/flara",
+  "pos": [
+   -8.8565,
+   3.6936,
+   20.163
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 4,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9009776711463928,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.5,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level10",
+  "path": "!flares/flares_1_lift/flara",
+  "pos": [
+   -12.1173,
+   3.6936,
+   15.4336
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 4,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9009776711463928,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.5,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level10",
+  "path": "!flares/flares_3_hala/flara_green",
+  "pos": [
+   -3.0181,
+   3.6258,
+   36.9208
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 4,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 0.06997308135032654,
+   "g": 0.6868277192115784,
+   "b": 0.7137255072593689,
+   "a": 1.0
+  },
+  "brightness": 1.0,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level10",
+  "path": "!flares/flares_4_schodiste/flara",
+  "pos": [
+   -7.8888,
+   0.8692,
+   80.607
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 4,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9009776711463928,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.2999999523162842,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level11",
+  "path": "flara",
+  "pos": [
+   -39.765,
+   57.6105,
+   132.5963
+  ],
+  "go_active": true,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun",
+  "flare_ref": {
+   "m_FileID": 8,
+   "m_PathID": 24
+  },
+  "color": {
+   "r": 1.0,
+   "g": 1.0,
+   "b": 1.0,
+   "a": 1.0
+  },
+  "brightness": 1.5,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level12",
+  "path": "!flares/!/flara",
+  "pos": [
+   -34.0198,
+   48.1785,
+   -2.7084
+  ],
+  "go_active": true,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun",
+  "flare_ref": {
+   "m_FileID": 17,
+   "m_PathID": 24
+  },
+  "color": {
+   "r": 1.0,
+   "g": 1.0,
+   "b": 1.0,
+   "a": 1.0
+  },
+  "brightness": 1.5,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level12",
+  "path": "!flares/!/flara",
+  "pos": [
+   -29.6416,
+   -0.4403,
+   22.5318
+  ],
+  "go_active": true,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 4,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9833002686500549,
+   "b": 0.7014925479888916,
+   "a": 1.0
+  },
+  "brightness": 1.0,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level12",
+  "path": "!flares/!/flara",
+  "pos": [
+   -11.942,
+   3.6148,
+   6.7566
+  ],
+  "go_active": true,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 4,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9833002686500549,
+   "b": 0.7014925479888916,
+   "a": 1.0
+  },
+  "brightness": 1.2999999523162842,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level12",
+  "path": "!flares/!/flara",
+  "pos": [
+   -17.7213,
+   3.6148,
+   4.4222
+  ],
+  "go_active": true,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 4,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9833002686500549,
+   "b": 0.7014925479888916,
+   "a": 1.0
+  },
+  "brightness": 1.2000000476837158,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level12",
+  "path": "!flares/!/flara",
+  "pos": [
+   -6.6638,
+   -0.8948,
+   11.2472
+  ],
+  "go_active": true,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 4,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 0.5803921222686768,
+   "g": 1.0,
+   "b": 0.9614287614822388,
+   "a": 1.0
+  },
+  "brightness": 1.2999999523162842,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level12",
+  "path": "!flares/!/flara",
+  "pos": [
+   -29.6416,
+   -0.4403,
+   19.721
+  ],
+  "go_active": true,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 4,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9833002686500549,
+   "b": 0.7014925479888916,
+   "a": 1.0
+  },
+  "brightness": 1.0,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level12",
+  "path": "!flares/!/flara",
+  "pos": [
+   -0.3544,
+   3.6148,
+   4.4222
+  ],
+  "go_active": true,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 4,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9833002686500549,
+   "b": 0.7014925479888916,
+   "a": 1.0
+  },
+  "brightness": 1.2999999523162842,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level12",
+  "path": "!flares/!/flara",
+  "pos": [
+   -3.6956,
+   -0.8948,
+   5.8534
+  ],
+  "go_active": true,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 4,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 0.5803921222686768,
+   "g": 1.0,
+   "b": 0.9614287614822388,
+   "a": 1.0
+  },
+  "brightness": 1.2999999523162842,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level12",
+  "path": "!flares/!/flara",
+  "pos": [
+   5.1894,
+   -0.8948,
+   5.8534
+  ],
+  "go_active": true,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 4,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 0.5803921222686768,
+   "g": 1.0,
+   "b": 0.9614287614822388,
+   "a": 1.0
+  },
+  "brightness": 1.2999999523162842,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level12",
+  "path": "!flares/!/flara",
+  "pos": [
+   11.6456,
+   -0.4403,
+   19.5318
+  ],
+  "go_active": true,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 4,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9833002686500549,
+   "b": 0.7014925479888916,
+   "a": 1.0
+  },
+  "brightness": 1.0,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level12",
+  "path": "!flares/!/flara",
+  "pos": [
+   -5.9748,
+   3.6148,
+   6.7566
+  ],
+  "go_active": true,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 4,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9833002686500549,
+   "b": 0.7014925479888916,
+   "a": 1.0
+  },
+  "brightness": 1.2999999523162842,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level12",
+  "path": "!flares/!/flara",
+  "pos": [
+   5.1894,
+   -0.8948,
+   11.2472
+  ],
+  "go_active": true,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 4,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 0.5803921222686768,
+   "g": 1.0,
+   "b": 0.9614287614822388,
+   "a": 1.0
+  },
+  "brightness": 1.2999999523162842,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level12",
+  "path": "!flares/!/flara",
+  "pos": [
+   11.6456,
+   -0.4403,
+   22.5318
+  ],
+  "go_active": true,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 4,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9833002686500549,
+   "b": 0.7014925479888916,
+   "a": 1.0
+  },
+  "brightness": 1.0,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level13",
+  "path": "!flares/flares_ulicka/flara_slunce",
+  "pos": [
+   -1.288,
+   26.3641,
+   39.7853
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun",
+  "flare_ref": {
+   "m_FileID": 3,
+   "m_PathID": 24
+  },
+  "color": {
+   "r": 1.0,
+   "g": 1.0,
+   "b": 1.0,
+   "a": 1.0
+  },
+  "brightness": 1.5,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level13",
+  "path": "!flares/flares_interier/flara",
+  "pos": [
+   -105.4141,
+   3.6376,
+   5.8455
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 5,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9009776711463928,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.5,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level13",
+  "path": "!flares/flara_slunce/sun",
+  "pos": [
+   -1.288,
+   26.3641,
+   43.4859
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun",
+  "flare_ref": {
+   "m_FileID": 3,
+   "m_PathID": 24
+  },
+  "color": {
+   "r": 1.0,
+   "g": 1.0,
+   "b": 1.0,
+   "a": 1.0
+  },
+  "brightness": 1.5,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level13",
+  "path": "!flares/flares_ulicka/flara",
+  "pos": [
+   -35.8886,
+   3.2788,
+   26.4134
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 5,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9009776711463928,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.2999999523162842,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level13",
+  "path": "!flares/time/time_1",
+  "pos": [
+   -50.9019,
+   25.4819,
+   3.9262
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun",
+  "flare_ref": {
+   "m_FileID": 3,
+   "m_PathID": 24
+  },
+  "color": {
+   "r": 1.0,
+   "g": 1.0,
+   "b": 1.0,
+   "a": 1.0
+  },
+  "brightness": 1.5,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level13",
+  "path": "!particles/particles_story_3/flara",
+  "pos": [
+   8.4637,
+   3.6989,
+   14.9323
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 5,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9574153423309326,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.2999999523162842,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level13",
+  "path": "!flares/flares_mistnost/flara",
+  "pos": [
+   3.5572,
+   3.3085,
+   -5.9723
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 5,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9009776711463928,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.2999999523162842,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level13",
+  "path": "!flares/flares_mistnost/flara",
+  "pos": [
+   9.1129,
+   3.3135,
+   6.025
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 5,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9009776711463928,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.2999999523162842,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level13",
+  "path": "!flares/flares_interier/flara",
+  "pos": [
+   -95.6029,
+   3.4623,
+   11.104
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 5,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9009776711463928,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.5,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level13",
+  "path": "!flares/flares_interier/flara",
+  "pos": [
+   -105.4141,
+   3.6376,
+   0.092
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 5,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9009776711463928,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.5,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level13",
+  "path": "!flares/flares_mistnost/flara",
+  "pos": [
+   9.1129,
+   3.3135,
+   1.4902
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 5,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9009776711463928,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.2999999523162842,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level13",
+  "path": "!flares/flares_interier/flara",
+  "pos": [
+   -95.8563,
+   3.4623,
+   -2.0622
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 5,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9009776711463928,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.5,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level13",
+  "path": "!flares/flares_mistnost/flara",
+  "pos": [
+   9.1129,
+   3.3135,
+   -1.3484
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 5,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9009776711463928,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.2999999523162842,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level13",
+  "path": "!flares/flares_interier/flara",
+  "pos": [
+   -89.9826,
+   3.4623,
+   8.0937
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 5,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9009776711463928,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.5,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level13",
+  "path": "!flares/flares_interier/flara",
+  "pos": [
+   -97.1435,
+   3.1926,
+   -5.6068
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 5,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9009776711463928,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.399999976158142,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level13",
+  "path": "!flares/flares_ulicka/flara",
+  "pos": [
+   -29.8379,
+   3.2373,
+   26.4134
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 5,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9009776711463928,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.2999999523162842,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level13",
+  "path": "!flares/flares_ulicka/flara",
+  "pos": [
+   -48.3973,
+   3.6014,
+   47.9326
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 5,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9009776711463928,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.2999999523162842,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level13",
+  "path": "!flares/flares_interier/flara",
+  "pos": [
+   -95.6029,
+   3.4623,
+   12.7485
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 5,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9009776711463928,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.5,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level13",
+  "path": "!flares/flares_ulicka/flara",
+  "pos": [
+   -48.3973,
+   3.6014,
+   36.0627
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 5,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9009776711463928,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.2999999523162842,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level13",
+  "path": "!flares/flares_interier/flara",
+  "pos": [
+   -105.165,
+   3.3841,
+   11.9978
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 5,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9009776711463928,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.5,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level13",
+  "path": "!flares/flares_interier/flara",
+  "pos": [
+   -101.6548,
+   3.1926,
+   -12.0715
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 5,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9009776711463928,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.399999976158142,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level13",
+  "path": "!flares/flares_ulicka/flara",
+  "pos": [
+   -42.0803,
+   3.5539,
+   32.7571
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 5,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9574153423309326,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.2999999523162842,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level14",
+  "path": "!flares/flares_C4/flara",
+  "pos": [
+   -20.707,
+   3.7326,
+   -6.4065
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 2,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9574153423309326,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.7000000476837158,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level14",
+  "path": "!flares/flares_C3/flara",
+  "pos": [
+   -9.3723,
+   3.7326,
+   -6.4065
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 2,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9574153423309326,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.7000000476837158,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level14",
+  "path": "!flares/flares_C4/flara",
+  "pos": [
+   -9.3723,
+   3.7326,
+   -6.4065
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 2,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9574153423309326,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.7000000476837158,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level14",
+  "path": "!flares/flares_C4/flara",
+  "pos": [
+   8.0575,
+   7.0846,
+   8.8285
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 2,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9574153423309326,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.7000000476837158,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level14",
+  "path": "!flares/flares_KZ3/flara",
+  "pos": [
+   26.2997,
+   6.9438,
+   8.8533
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 2,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9574153423309326,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.2999999523162842,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level14",
+  "path": "!flares/flares_KZ2/flara",
+  "pos": [
+   -24.1204,
+   3.3316,
+   -9.0515
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 2,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.3731343150138855,
+   "b": 0.3731343150138855,
+   "a": 1.0
+  },
+  "brightness": 1.2999999523162842,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level14",
+  "path": "!flares/flares_TD1/flara",
+  "pos": [
+   -8.9393,
+   4.8724,
+   40.5578
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 2,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9574153423309326,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.2999999523162842,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level14",
+  "path": "!flares/flares_ulicka/flara",
+  "pos": [
+   -8.9393,
+   4.8724,
+   40.5578
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 2,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9574153423309326,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.2999999523162842,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level14",
+  "path": "!flares/flares_KZ3/flara",
+  "pos": [
+   8.8744,
+   6.9438,
+   8.8533
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 2,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9574153423309326,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.2999999523162842,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level14",
+  "path": "!flares/flares_KZ3/flara",
+  "pos": [
+   -2.8472,
+   3.3072,
+   0.0784
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 2,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.2731662094593048,
+   "b": 0.1921568512916565,
+   "a": 1.0
+  },
+  "brightness": 1.0,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level14",
+  "path": "!flares/flares_TD1/flara",
+  "pos": [
+   -20.9715,
+   4.8724,
+   37.4635
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 2,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9574153423309326,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.2999999523162842,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level14",
+  "path": "!flares/flares_KZ2/flara",
+  "pos": [
+   -29.7953,
+   10.0324,
+   -18.5077
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 2,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9574153423309326,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.5,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level14",
+  "path": "!flares/flares_C3/flara",
+  "pos": [
+   -14.9227,
+   3.7326,
+   -6.4065
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 2,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9574153423309326,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.7000000476837158,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level14",
+  "path": "!flares/flares_KZ2/flara",
+  "pos": [
+   -27.0856,
+   3.5408,
+   11.8113
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 2,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9574153423309326,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.5,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level14",
+  "path": "!flares/flares_ulicka/flara",
+  "pos": [
+   -5.476,
+   3.6772,
+   45.2698
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 2,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9574153423309326,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.5,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level14",
+  "path": "!flares/flares_ulicka/flara",
+  "pos": [
+   -20.9715,
+   4.8724,
+   40.5578
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 2,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9574153423309326,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.2999999523162842,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level14",
+  "path": "!flares/flares_jezero/flara",
+  "pos": [
+   -12.0922,
+   0.6562,
+   21.0478
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 2,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.8132727742195129,
+   "b": 0.5671641826629639,
+   "a": 1.0
+  },
+  "brightness": 1.2000000476837158,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level14",
+  "path": "!flares/flares_C3/flara",
+  "pos": [
+   -0.4205,
+   3.7326,
+   -8.9629
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 2,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9574153423309326,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.7000000476837158,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level14",
+  "path": "!flares/flares_C3/flara",
+  "pos": [
+   8.0575,
+   7.0846,
+   8.8285
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 2,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9574153423309326,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.7000000476837158,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level14",
+  "path": "!flares/flares_KZ3/flara",
+  "pos": [
+   0.2168,
+   10.106,
+   16.9617
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 2,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9574153423309326,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.5,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level14",
+  "path": "!flares/flares_TD1/flara",
+  "pos": [
+   -8.9393,
+   4.8724,
+   37.4635
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 2,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9574153423309326,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.2999999523162842,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level14",
+  "path": "!flares/flares_ulicka/flara",
+  "pos": [
+   -8.9393,
+   4.8724,
+   37.4635
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 2,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9574153423309326,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.2999999523162842,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level14",
+  "path": "!flares/flares_jezero/flara",
+  "pos": [
+   -12.0922,
+   0.6562,
+   31.5478
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 2,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.8132727742195129,
+   "b": 0.5671641826629639,
+   "a": 1.0
+  },
+  "brightness": 1.2000000476837158,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level14",
+  "path": "!flares/flares_C4/flara",
+  "pos": [
+   -14.9227,
+   3.7326,
+   -6.4065
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 2,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9574153423309326,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.7000000476837158,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level14",
+  "path": "!flares/flares_KZ2/flara",
+  "pos": [
+   -49.6875,
+   10.2114,
+   -0.5617
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 2,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9574153423309326,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.5,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level14",
+  "path": "!flares/flares_C4/flara",
+  "pos": [
+   -0.4205,
+   3.7326,
+   -8.9629
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 2,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9574153423309326,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.7000000476837158,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level14",
+  "path": "!flares/flares_KZ2/flara",
+  "pos": [
+   -34.3009,
+   10.2114,
+   0.1858
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 2,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9574153423309326,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.5,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level14",
+  "path": "!flares/flares_ulicka/flara",
+  "pos": [
+   -15.0073,
+   4.8724,
+   40.5578
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 2,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9574153423309326,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.2999999523162842,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level14",
+  "path": "!flares/flares_C4/flara",
+  "pos": [
+   -27.0668,
+   3.4521,
+   11.5512
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 2,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9574153423309326,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.7000000476837158,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level14",
+  "path": "!flares/flares_ulicka/flara",
+  "pos": [
+   -5.476,
+   3.6772,
+   56.8781
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 2,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.8924663066864014,
+   "b": 0.7238805890083313,
+   "a": 1.0
+  },
+  "brightness": 1.5,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level14",
+  "path": "!flares/flares_C4/flara",
+  "pos": [
+   -14.864,
+   3.4521,
+   0.5934
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 2,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9574153423309326,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.7000000476837158,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level14",
+  "path": "!flares/flares_C4/flara",
+  "pos": [
+   -5.9959,
+   3.3778,
+   -8.9776
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 2,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.34328359365463257,
+   "b": 0.34328359365463257,
+   "a": 1.0
+  },
+  "brightness": 1.7000000476837158,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level14",
+  "path": "!flares/flares_ulicka/flara",
+  "pos": [
+   -15.0073,
+   4.8724,
+   37.4635
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 2,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9574153423309326,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.2999999523162842,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level14",
+  "path": "!flares/flares_ulicka/flara",
+  "pos": [
+   -20.9715,
+   4.8724,
+   37.4635
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 2,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9574153423309326,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.2999999523162842,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level14",
+  "path": "!flares/flares_TD1/flara",
+  "pos": [
+   -20.9715,
+   4.8724,
+   40.5578
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 2,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9574153423309326,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.2999999523162842,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level14",
+  "path": "!flares/flares_KZ3/flara",
+  "pos": [
+   6.7728,
+   10.106,
+   -0.9402
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 2,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9574153423309326,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.5,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level14",
+  "path": "!flares/flares_C3/flara",
+  "pos": [
+   -20.707,
+   3.7326,
+   -6.4065
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 2,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9574153423309326,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.7000000476837158,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level14",
+  "path": "!flares/flares_ulicka/flara",
+  "pos": [
+   -2.9162,
+   3.3072,
+   36.1114
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 2,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9574153423309326,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.2000000476837158,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level14",
+  "path": "!flares/flares_C3/flara",
+  "pos": [
+   -5.9959,
+   3.3778,
+   -8.9776
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 2,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.34328359365463257,
+   "b": 0.34328359365463257,
+   "a": 1.0
+  },
+  "brightness": 1.7000000476837158,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level15",
+  "path": "!flares/flares_podchod/flara",
+  "pos": [
+   -47.5902,
+   3.7251,
+   -1.5019
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 5,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9009776711463928,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.2000000476837158,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level15",
+  "path": "!flares/flares_podchod/flara",
+  "pos": [
+   -11.3373,
+   4.2287,
+   23.9919
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 5,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9009776711463928,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.399999976158142,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level15",
+  "path": "!flares/flares_podchod/flara",
+  "pos": [
+   -0.5254,
+   4.2287,
+   23.9919
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 5,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9009776711463928,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.399999976158142,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level15",
+  "path": "!flares/flares_chodba/flara",
+  "pos": [
+   -35.1185,
+   3.6369,
+   -2.9492
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 5,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9009776711463928,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.399999976158142,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level15",
+  "path": "!flares/flares_chodba/flara_red",
+  "pos": [
+   -24.067,
+   0.7211,
+   -8.703
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 5,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.11940300464630127,
+   "b": 0.11940300464630127,
+   "a": 1.0
+  },
+  "brightness": 1.2999999523162842,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level15",
+  "path": "!flares/flares_samurai/flara",
+  "pos": [
+   17.4725,
+   1.7277,
+   -6.9101
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 5,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9009776711463928,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.2999999523162842,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level15",
+  "path": "!flares/flares_samurai/flara",
+  "pos": [
+   7.5344,
+   1.7277,
+   -6.9101
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 5,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9009776711463928,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.2999999523162842,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level15",
+  "path": "!flares/flares_podchod/flara",
+  "pos": [
+   -0.5254,
+   4.2287,
+   -14.4176
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 5,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9009776711463928,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.399999976158142,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level15",
+  "path": "!flares/flares_samurai/flara",
+  "pos": [
+   1.8712,
+   4.2596,
+   0.5955
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 5,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9009776711463928,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.2999999523162842,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level15",
+  "path": "!flares/flares_podchod/flara",
+  "pos": [
+   -20.9752,
+   3.6873,
+   -5.1568
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 5,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9009776711463928,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.399999976158142,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level15",
+  "path": "!flares/flares_chodba/flara_red",
+  "pos": [
+   -29.9359,
+   0.7211,
+   -8.703
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 5,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.11940300464630127,
+   "b": 0.11940300464630127,
+   "a": 1.0
+  },
+  "brightness": 1.2999999523162842,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level15",
+  "path": "!flares/flares_samurai/flara",
+  "pos": [
+   23.1147,
+   4.2596,
+   5.4919
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 5,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9009776711463928,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.2999999523162842,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level15",
+  "path": "!flares/flares_podchod/flara",
+  "pos": [
+   -0.5254,
+   4.2287,
+   -8.2903
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 5,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9009776711463928,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.2999999523162842,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level15",
+  "path": "!flares/flares_chodba/flara",
+  "pos": [
+   -32.9752,
+   3.6873,
+   -5.1568
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 5,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9009776711463928,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.399999976158142,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level15",
+  "path": "!flares/flares_samurai/flara",
+  "pos": [
+   0.9188,
+   3.0764,
+   11.6748
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 5,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9009776711463928,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.2999999523162842,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level15",
+  "path": "!flares/flares_samurai/flara",
+  "pos": [
+   4.3279,
+   4.4002,
+   -11.6299
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 5,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9009776711463928,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.2999999523162842,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level15",
+  "path": "!flares/flares_podchod/flara",
+  "pos": [
+   -11.3373,
+   4.2287,
+   43.0856
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 5,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9878538846969604,
+   "b": 0.8731343150138855,
+   "a": 1.0
+  },
+  "brightness": 0.800000011920929,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level15",
+  "path": "!flares/flares_samurai/flara",
+  "pos": [
+   26.0539,
+   4.2596,
+   0.6618
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 5,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9009776711463928,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.2999999523162842,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level15",
+  "path": "!flares/flares_chodba/flara",
+  "pos": [
+   -26.9752,
+   3.6873,
+   -5.1568
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 5,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9009776711463928,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.399999976158142,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level15",
+  "path": "!flares/flares_samurai/flara",
+  "pos": [
+   16.7624,
+   4.2596,
+   -5.3493
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 5,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9009776711463928,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.2999999523162842,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level15",
+  "path": "!flares/flares_chodba/flara",
+  "pos": [
+   -18.0995,
+   0.7843,
+   -2.923
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 5,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9009776711463928,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.2000000476837158,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level15",
+  "path": "!flares/flares_podchod/flara",
+  "pos": [
+   -12.7306,
+   2.7358,
+   -5.3895
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 5,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 0.49253731966018677,
+   "g": 1.0,
+   "b": 0.8722472190856934,
+   "a": 1.0
+  },
+  "brightness": 1.0,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level15",
+  "path": "!flares/flares_podchod/flara",
+  "pos": [
+   -0.5254,
+   4.2287,
+   14.9911
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 5,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9009776711463928,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.399999976158142,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level15",
+  "path": "!flares/flares_podchod/flara",
+  "pos": [
+   -11.3373,
+   4.2287,
+   18.2315
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 5,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9009776711463928,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.399999976158142,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level2",
+  "path": "!flares/!garage/flara",
+  "pos": [
+   -44.9051,
+   3.4289,
+   -18.5302
+  ],
+  "go_active": true,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 4,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9009776711463928,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.0,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level2",
+  "path": "!flares/!garage/flara",
+  "pos": [
+   -50.8564,
+   3.4289,
+   -18.1898
+  ],
+  "go_active": true,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 4,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9009776711463928,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.0,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level2",
+  "path": "!flares/!garage/flara",
+  "pos": [
+   -44.9051,
+   3.4289,
+   -23.4465
+  ],
+  "go_active": true,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 4,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9009776711463928,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.0,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level2",
+  "path": "!flares/!garage/flara",
+  "pos": [
+   -42.4426,
+   3.6581,
+   -11.4678
+  ],
+  "go_active": true,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 4,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9009776711463928,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.5,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level2",
+  "path": "!flares/!garage/flara",
+  "pos": [
+   -50.8564,
+   3.4289,
+   -6.5846
+  ],
+  "go_active": true,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 4,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9009776711463928,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.0,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level2",
+  "path": "!flares/!stred/flara",
+  "pos": [
+   -14.8924,
+   3.4221,
+   0.4419
+  ],
+  "go_active": true,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 4,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9574153423309326,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.5,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level2",
+  "path": "!flares/!garage/flara",
+  "pos": [
+   -50.8564,
+   3.4289,
+   -11.344
+  ],
+  "go_active": true,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 4,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9009776711463928,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.0,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level2",
+  "path": "!flares/!garage/flara",
+  "pos": [
+   -42.3854,
+   3.7409,
+   -23.4908
+  ],
+  "go_active": true,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 4,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9009776711463928,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.5,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level2",
+  "path": "!flares/!garage/flara",
+  "pos": [
+   -44.9051,
+   3.4289,
+   -28.1431
+  ],
+  "go_active": true,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 4,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9009776711463928,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.0,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level2",
+  "path": "!flares/!stred/flara",
+  "pos": [
+   -27.0272,
+   3.3329,
+   11.562
+  ],
+  "go_active": true,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 4,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9574153423309326,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.5,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level2",
+  "path": "!flares/!stred/flara",
+  "pos": [
+   -0.5011,
+   3.6713,
+   -8.9068
+  ],
+  "go_active": true,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 4,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9574153423309326,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.7000000476837158,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level3",
+  "path": "!flares/flara",
+  "pos": [
+   -27.3399,
+   4.3554,
+   7.7687
+  ],
+  "go_active": true,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 3,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9222041368484497,
+   "b": 0.7761194109916687,
+   "a": 1.0
+  },
+  "brightness": 1.5,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level3",
+  "path": "!flares/flara",
+  "pos": [
+   2.5894,
+   5.0286,
+   9.5663
+  ],
+  "go_active": true,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 3,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9222041368484497,
+   "b": 0.7761194109916687,
+   "a": 1.0
+  },
+  "brightness": 1.5,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level3",
+  "path": "!flares/flara",
+  "pos": [
+   -8.5236,
+   5.0425,
+   8.8087
+  ],
+  "go_active": true,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 3,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9222041368484497,
+   "b": 0.7761194109916687,
+   "a": 1.0
+  },
+  "brightness": 1.5,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level3",
+  "path": "!flares/flara",
+  "pos": [
+   -3.4797,
+   7.6563,
+   27.4339
+  ],
+  "go_active": true,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 3,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9222041368484497,
+   "b": 0.7761194109916687,
+   "a": 1.0
+  },
+  "brightness": 1.5,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level3",
+  "path": "!flares/flara",
+  "pos": [
+   -21.3925,
+   7.6563,
+   27.4589
+  ],
+  "go_active": true,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 3,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9222041368484497,
+   "b": 0.7761194109916687,
+   "a": 1.0
+  },
+  "brightness": 1.5,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level3",
+  "path": "!flares/flara",
+  "pos": [
+   -15.5188,
+   5.0425,
+   8.8087
+  ],
+  "go_active": true,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 3,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9222041368484497,
+   "b": 0.7761194109916687,
+   "a": 1.0
+  },
+  "brightness": 1.5,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level4",
+  "path": "!flares/flara",
+  "pos": [
+   -27.3399,
+   4.3554,
+   7.7687
+  ],
+  "go_active": true,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 2,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9222041368484497,
+   "b": 0.7761194109916687,
+   "a": 1.0
+  },
+  "brightness": 1.5,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level4",
+  "path": "!flares/flara",
+  "pos": [
+   2.5894,
+   5.0286,
+   9.5663
+  ],
+  "go_active": true,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 2,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9222041368484497,
+   "b": 0.7761194109916687,
+   "a": 1.0
+  },
+  "brightness": 1.5,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level4",
+  "path": "!flares/flara",
+  "pos": [
+   -8.5236,
+   5.0425,
+   8.8087
+  ],
+  "go_active": true,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 2,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9222041368484497,
+   "b": 0.7761194109916687,
+   "a": 1.0
+  },
+  "brightness": 1.5,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level4",
+  "path": "!flares/flara",
+  "pos": [
+   -3.4797,
+   7.6563,
+   27.4339
+  ],
+  "go_active": true,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 2,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9222041368484497,
+   "b": 0.7761194109916687,
+   "a": 1.0
+  },
+  "brightness": 1.5,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level4",
+  "path": "!flares/flara",
+  "pos": [
+   -21.3925,
+   7.6563,
+   27.4589
+  ],
+  "go_active": true,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 2,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9222041368484497,
+   "b": 0.7761194109916687,
+   "a": 1.0
+  },
+  "brightness": 1.5,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level4",
+  "path": "!flares/flara",
+  "pos": [
+   -15.5188,
+   5.0425,
+   8.8087
+  ],
+  "go_active": true,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 2,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9222041368484497,
+   "b": 0.7761194109916687,
+   "a": 1.0
+  },
+  "brightness": 1.5,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level5",
+  "path": "!flares/sun",
+  "pos": [
+   -100.0743,
+   65.3058,
+   10.2056
+  ],
+  "go_active": true,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun",
+  "flare_ref": {
+   "m_FileID": 5,
+   "m_PathID": 24
+  },
+  "color": {
+   "r": 1.0,
+   "g": 1.0,
+   "b": 1.0,
+   "a": 1.0
+  },
+  "brightness": 1.5,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level6",
+  "path": "!flares/flara",
+  "pos": [
+   -70.9855,
+   0.8195,
+   32.9481
+  ],
+  "go_active": true,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_light_1",
+  "flare_ref": {
+   "m_FileID": 2,
+   "m_PathID": 88
+  },
+  "color": {
+   "r": 1.0,
+   "g": 1.0,
+   "b": 1.0,
+   "a": 1.0
+  },
+  "brightness": 2.0,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level6",
+  "path": "!flares/flara",
+  "pos": [
+   -36.4357,
+   -0.1708,
+   30.5658
+  ],
+  "go_active": true,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 4,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9222041368484497,
+   "b": 0.7761194109916687,
+   "a": 1.0
+  },
+  "brightness": 1.2000000476837158,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level6",
+  "path": "!flares/flara",
+  "pos": [
+   -33.4922,
+   2.7374,
+   45.8416
+  ],
+  "go_active": true,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 4,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9222041368484497,
+   "b": 0.7761194109916687,
+   "a": 1.0
+  },
+  "brightness": 1.2000000476837158,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level6",
+  "path": "!flares/flara",
+  "pos": [
+   -30.5478,
+   -0.1641,
+   24.5519
+  ],
+  "go_active": true,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 4,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9222041368484497,
+   "b": 0.7761194109916687,
+   "a": 1.0
+  },
+  "brightness": 1.2000000476837158,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level6",
+  "path": "!flares/flara",
+  "pos": [
+   -60.4067,
+   0.9,
+   32.9481
+  ],
+  "go_active": true,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_light_1",
+  "flare_ref": {
+   "m_FileID": 2,
+   "m_PathID": 88
+  },
+  "color": {
+   "r": 1.0,
+   "g": 1.0,
+   "b": 1.0,
+   "a": 1.0
+  },
+  "brightness": 1.5,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level6",
+  "path": "!flares/flara",
+  "pos": [
+   -66.529,
+   4.6946,
+   41.9151
+  ],
+  "go_active": true,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_light_1",
+  "flare_ref": {
+   "m_FileID": 2,
+   "m_PathID": 88
+  },
+  "color": {
+   "r": 1.0,
+   "g": 1.0,
+   "b": 1.0,
+   "a": 1.0
+  },
+  "brightness": 3.0,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level6",
+  "path": "!flares/flara",
+  "pos": [
+   -54.029,
+   7.1209,
+   42.0216
+  ],
+  "go_active": true,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_light_1",
+  "flare_ref": {
+   "m_FileID": 2,
+   "m_PathID": 88
+  },
+  "color": {
+   "r": 1.0,
+   "g": 1.0,
+   "b": 1.0,
+   "a": 1.0
+  },
+  "brightness": 1.5,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level6",
+  "path": "!flares/flara",
+  "pos": [
+   -17.9469,
+   3.1422,
+   44.6966
+  ],
+  "go_active": true,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_light_1",
+  "flare_ref": {
+   "m_FileID": 2,
+   "m_PathID": 88
+  },
+  "color": {
+   "r": 1.0,
+   "g": 1.0,
+   "b": 1.0,
+   "a": 1.0
+  },
+  "brightness": 2.0,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level6",
+  "path": "!flares/flara",
+  "pos": [
+   -50.7212,
+   0.3802,
+   46.6543
+  ],
+  "go_active": true,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 4,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9222041368484497,
+   "b": 0.7761194109916687,
+   "a": 1.0
+  },
+  "brightness": 1.2000000476837158,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level6",
+  "path": "!flares/flara",
+  "pos": [
+   -30.5478,
+   -0.1438,
+   30.5668
+  ],
+  "go_active": true,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 4,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9222041368484497,
+   "b": 0.7761194109916687,
+   "a": 1.0
+  },
+  "brightness": 1.2000000476837158,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level6",
+  "path": "!flares/flara",
+  "pos": [
+   -28.8313,
+   -4.8457,
+   35.7902
+  ],
+  "go_active": true,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 4,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9222041368484497,
+   "b": 0.7761194109916687,
+   "a": 1.0
+  },
+  "brightness": 1.2000000476837158,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level6",
+  "path": "!flares/flara",
+  "pos": [
+   -50.5704,
+   7.4969,
+   41.9872
+  ],
+  "go_active": true,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_light_1",
+  "flare_ref": {
+   "m_FileID": 2,
+   "m_PathID": 88
+  },
+  "color": {
+   "r": 1.0,
+   "g": 1.0,
+   "b": 1.0,
+   "a": 1.0
+  },
+  "brightness": 2.0,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level6",
+  "path": "!flares/flara",
+  "pos": [
+   -60.4775,
+   4.4891,
+   49.7727
+  ],
+  "go_active": true,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_light_1",
+  "flare_ref": {
+   "m_FileID": 2,
+   "m_PathID": 88
+  },
+  "color": {
+   "r": 1.0,
+   "g": 1.0,
+   "b": 1.0,
+   "a": 1.0
+  },
+  "brightness": 1.5,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level6",
+  "path": "!flares/flara",
+  "pos": [
+   -30.5798,
+   0.4033,
+   36.5241
+  ],
+  "go_active": true,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 4,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9222041368484497,
+   "b": 0.7761194109916687,
+   "a": 1.0
+  },
+  "brightness": 1.2000000476837158,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level6",
+  "path": "!flares/flara",
+  "pos": [
+   -54.4448,
+   -4.0558,
+   38.9427
+  ],
+  "go_active": true,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_light_1",
+  "flare_ref": {
+   "m_FileID": 2,
+   "m_PathID": 88
+  },
+  "color": {
+   "r": 1.0,
+   "g": 1.0,
+   "b": 1.0,
+   "a": 1.0
+  },
+  "brightness": 2.0,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level6",
+  "path": "!flares/flara",
+  "pos": [
+   -38.0813,
+   -4.8457,
+   35.7902
+  ],
+  "go_active": true,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 4,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9222041368484497,
+   "b": 0.7761194109916687,
+   "a": 1.0
+  },
+  "brightness": 1.2000000476837158,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level6",
+  "path": "!flares/flara",
+  "pos": [
+   -36.4357,
+   -0.1181,
+   24.5998
+  ],
+  "go_active": true,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 4,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9222041368484497,
+   "b": 0.7761194109916687,
+   "a": 1.0
+  },
+  "brightness": 1.2000000476837158,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level6",
+  "path": "!flares/flara",
+  "pos": [
+   -36.4357,
+   0.3301,
+   36.6224
+  ],
+  "go_active": true,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 4,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9222041368484497,
+   "b": 0.7761194109916687,
+   "a": 1.0
+  },
+  "brightness": 1.2000000476837158,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level6",
+  "path": "!flares/flara",
+  "pos": [
+   -60.3893,
+   -4.0195,
+   45.1981
+  ],
+  "go_active": true,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_light_1",
+  "flare_ref": {
+   "m_FileID": 2,
+   "m_PathID": 88
+  },
+  "color": {
+   "r": 1.0,
+   "g": 1.0,
+   "b": 1.0,
+   "a": 1.0
+  },
+  "brightness": 2.0,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level7",
+  "path": "!flares/!/flara",
+  "pos": [
+   -23.5622,
+   3.7329,
+   51.5443
+  ],
+  "go_active": true,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 2,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9574153423309326,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.5,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level7",
+  "path": "!flares/!/flara",
+  "pos": [
+   -24.984,
+   3.7329,
+   39.007
+  ],
+  "go_active": true,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 2,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9574153423309326,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.5,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level7",
+  "path": "!flares/!/flara",
+  "pos": [
+   -21.4906,
+   3.7329,
+   35.5123
+  ],
+  "go_active": true,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 2,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9574153423309326,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.5,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level7",
+  "path": "!flares/!/flara",
+  "pos": [
+   -23.6232,
+   3.7839,
+   26.1852
+  ],
+  "go_active": true,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 2,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9574153423309326,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.2999999523162842,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level7",
+  "path": "!flares/!/flara",
+  "pos": [
+   -3.015,
+   3.162,
+   20.9345
+  ],
+  "go_active": true,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 2,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9574153423309326,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.2999999523162842,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level7",
+  "path": "!flares/!/flara",
+  "pos": [
+   -17.5201,
+   3.7329,
+   45.4568
+  ],
+  "go_active": true,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 2,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9574153423309326,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.5,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level7",
+  "path": "!flares/!/flara",
+  "pos": [
+   -3.0334,
+   3.4897,
+   32.7255
+  ],
+  "go_active": true,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 2,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9574153423309326,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.2999999523162842,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level7",
+  "path": "!flares/!/flara",
+  "pos": [
+   -24.984,
+   3.7329,
+   44.9996
+  ],
+  "go_active": true,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 2,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9574153423309326,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.5,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level7",
+  "path": "!flares/!/flara",
+  "pos": [
+   -23.6232,
+   3.7518,
+   28.3313
+  ],
+  "go_active": true,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 2,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9574153423309326,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.2999999523162842,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level7",
+  "path": "!flares/!/flara",
+  "pos": [
+   -14.9971,
+   3.7329,
+   59.9692
+  ],
+  "go_active": true,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 2,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9574153423309326,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.5,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level7",
+  "path": "!flares/!/flara",
+  "pos": [
+   -21.4906,
+   3.7329,
+   31.5106
+  ],
+  "go_active": true,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 2,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.9574153423309326,
+   "b": 0.8078431487083435,
+   "a": 1.0
+  },
+  "brightness": 1.5,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level8",
+  "path": "!flares/flares_bunkr/flara",
+  "pos": [
+   -39.4944,
+   3.7571,
+   -31.8511
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 5,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 1.0,
+   "b": 1.0,
+   "a": 1.0
+  },
+  "brightness": 1.2999999523162842,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level8",
+  "path": "!flares/flares_bunkr/flara",
+  "pos": [
+   -33.4944,
+   3.7571,
+   -37.1721
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 5,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 1.0,
+   "b": 1.0,
+   "a": 1.0
+  },
+  "brightness": 1.2999999523162842,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level8",
+  "path": "!flares/flares_bunkr/flara",
+  "pos": [
+   -33.4944,
+   3.7571,
+   -31.8511
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 5,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 1.0,
+   "b": 1.0,
+   "a": 1.0
+  },
+  "brightness": 1.2999999523162842,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level8",
+  "path": "!flares/flares_bunkr/flara",
+  "pos": [
+   -39.4944,
+   3.7571,
+   -37.1721
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 5,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 1.0,
+   "b": 1.0,
+   "a": 1.0
+  },
+  "brightness": 1.2999999523162842,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level8",
+  "path": "!flares/flares_bunkr/flara",
+  "pos": [
+   -33.4944,
+   3.7571,
+   -6.8211
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 5,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.32929757237434387,
+   "b": 0.19402986764907837,
+   "a": 1.0
+  },
+  "brightness": 1.0,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level8",
+  "path": "!flares/flares_bunkr/flara",
+  "pos": [
+   -27.4944,
+   3.7571,
+   -31.8511
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 5,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 1.0,
+   "b": 1.0,
+   "a": 1.0
+  },
+  "brightness": 1.2999999523162842,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level8",
+  "path": "!flares/flares_bunkr/flara",
+  "pos": [
+   -20.5166,
+   3.7251,
+   -28.9507
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 5,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 1.0,
+   "b": 1.0,
+   "a": 1.0
+  },
+  "brightness": 1.5,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level8",
+  "path": "!flares/flares_bunkr/flara",
+  "pos": [
+   -27.4944,
+   3.7571,
+   -6.8211
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 5,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.32929757237434387,
+   "b": 0.19402986764907837,
+   "a": 1.0
+  },
+  "brightness": 1.0,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level8",
+  "path": "!flares/flares_bunkr/flara",
+  "pos": [
+   -21.4944,
+   3.7571,
+   -37.1721
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 5,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 1.0,
+   "b": 1.0,
+   "a": 1.0
+  },
+  "brightness": 1.2999999523162842,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level8",
+  "path": "!flares/flares_bunkr/flara",
+  "pos": [
+   -39.4944,
+   3.7571,
+   -6.8211
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 5,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.32929757237434387,
+   "b": 0.19402986764907837,
+   "a": 1.0
+  },
+  "brightness": 1.0,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level8",
+  "path": "!flares/flares_bunkr/flara",
+  "pos": [
+   -27.4944,
+   3.7571,
+   -37.1721
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 5,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 1.0,
+   "b": 1.0,
+   "a": 1.0
+  },
+  "brightness": 1.2999999523162842,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level8",
+  "path": "!flares/flares_bunkr/flara",
+  "pos": [
+   -21.4944,
+   3.7571,
+   -6.8211
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 5,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.32929757237434387,
+   "b": 0.19402986764907837,
+   "a": 1.0
+  },
+  "brightness": 1.0,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level8",
+  "path": "!flares/flares_bunkr/flara",
+  "pos": [
+   -34.3819,
+   3.7251,
+   -15.0276
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 5,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 1.0,
+   "b": 1.0,
+   "a": 1.0
+  },
+  "brightness": 1.5,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level8",
+  "path": "!flares/flares_bunkr/flara",
+  "pos": [
+   -20.5444,
+   3.7251,
+   -15.0276
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 5,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 1.0,
+   "b": 1.0,
+   "a": 1.0
+  },
+  "brightness": 1.5,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level8",
+  "path": "!flares/flares_bunkr/flara",
+  "pos": [
+   -21.4944,
+   3.7571,
+   -31.8511
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 5,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 1.0,
+   "b": 1.0,
+   "a": 1.0
+  },
+  "brightness": 1.2999999523162842,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level9",
+  "path": "!flares2/flares_bunkr/flara",
+  "pos": [
+   -31.6811,
+   5.2154,
+   -26.0352
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 6,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 1.0,
+   "b": 1.0,
+   "a": 1.0
+  },
+  "brightness": 1.5,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level9",
+  "path": "!flares2/flares_bunkr/flara",
+  "pos": [
+   -39.4944,
+   3.7571,
+   -31.8511
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 6,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 1.0,
+   "b": 1.0,
+   "a": 1.0
+  },
+  "brightness": 1.2999999523162842,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level9",
+  "path": "!flares2/flares_bunkr/flara",
+  "pos": [
+   -39.4944,
+   3.7571,
+   -6.8211
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 6,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.32929757237434387,
+   "b": 0.19402986764907837,
+   "a": 1.0
+  },
+  "brightness": 1.0,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level9",
+  "path": "!flares2/flares_bunkr/flara",
+  "pos": [
+   -21.4944,
+   3.7571,
+   -6.8211
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 6,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.32929757237434387,
+   "b": 0.19402986764907837,
+   "a": 1.0
+  },
+  "brightness": 1.0,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level9",
+  "path": "!flares2/flares_bunkr/flara",
+  "pos": [
+   -33.4944,
+   3.7571,
+   -37.1721
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 6,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 1.0,
+   "b": 1.0,
+   "a": 1.0
+  },
+  "brightness": 1.2999999523162842,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level9",
+  "path": "!flares2/flares_bunkr/flara",
+  "pos": [
+   -23.3973,
+   5.2154,
+   -26.0352
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 6,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 1.0,
+   "b": 1.0,
+   "a": 1.0
+  },
+  "brightness": 1.5,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level9",
+  "path": "!flares2/flares_bunkr/flara",
+  "pos": [
+   -27.4944,
+   3.7571,
+   -6.8211
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 6,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.32929757237434387,
+   "b": 0.19402986764907837,
+   "a": 1.0
+  },
+  "brightness": 1.0,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level9",
+  "path": "!flares2/flares_bunkr/flara",
+  "pos": [
+   -33.4944,
+   3.7571,
+   -31.8511
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 6,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 1.0,
+   "b": 1.0,
+   "a": 1.0
+  },
+  "brightness": 1.2999999523162842,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level9",
+  "path": "!flares2/flares_bunkr/flara",
+  "pos": [
+   -27.4944,
+   3.7571,
+   -37.1721
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 6,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 1.0,
+   "b": 1.0,
+   "a": 1.0
+  },
+  "brightness": 1.2999999523162842,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level9",
+  "path": "!flares2/flares_bunkr/flara",
+  "pos": [
+   -27.4944,
+   3.7571,
+   -31.8511
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 6,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 1.0,
+   "b": 1.0,
+   "a": 1.0
+  },
+  "brightness": 1.2999999523162842,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level9",
+  "path": "!flares2/flares_bunkr/flara",
+  "pos": [
+   -23.3973,
+   5.2154,
+   -17.9619
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 6,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 1.0,
+   "b": 1.0,
+   "a": 1.0
+  },
+  "brightness": 1.5,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level9",
+  "path": "!flares2/flares_bunkr/flara",
+  "pos": [
+   -31.6506,
+   5.2154,
+   -17.9619
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 6,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 1.0,
+   "b": 1.0,
+   "a": 1.0
+  },
+  "brightness": 1.5,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level9",
+  "path": "!flares2/flares_bunkr/flara",
+  "pos": [
+   -21.4944,
+   3.7571,
+   -31.8511
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 6,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 1.0,
+   "b": 1.0,
+   "a": 1.0
+  },
+  "brightness": 1.2999999523162842,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level9",
+  "path": "!flares2/flares_bunkr/flara",
+  "pos": [
+   -21.4944,
+   3.7571,
+   -37.1721
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 6,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 1.0,
+   "b": 1.0,
+   "a": 1.0
+  },
+  "brightness": 1.2999999523162842,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level9",
+  "path": "!flares2/flares_bunkr/flara",
+  "pos": [
+   -39.4944,
+   3.7571,
+   -37.1721
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 6,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 1.0,
+   "b": 1.0,
+   "a": 1.0
+  },
+  "brightness": 1.2999999523162842,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ },
+ {
+  "file": "level9",
+  "path": "!flares2/flares_bunkr/flara",
+  "pos": [
+   -33.4944,
+   3.7571,
+   -6.8211
+  ],
+  "go_active": false,
+  "layer": 0,
+  "enabled": 1,
+  "flare": "Flare_sun 2",
+  "flare_ref": {
+   "m_FileID": 6,
+   "m_PathID": 227
+  },
+  "color": {
+   "r": 1.0,
+   "g": 0.32929757237434387,
+   "b": 0.19402986764907837,
+   "a": 1.0
+  },
+  "brightness": 1.0,
+  "fadeSpeed": 3.0,
+  "ignoreLayers": {
+   "m_Bits": 3862
+  },
+  "directional": false
+ }
+]

@@ -80,9 +80,25 @@ Shader "MADFINGER/PostFX/WaterScreenRefraction" {
 				n.xy *= _BumpStrength;
 				n = normalize(n);
 
-				float3 col = tex2D(_MainTex, i.uv + n.xy * i.color.r).rgb + (_Color.rgb * i.intensity);
+				// Vertex colour (ScreenDrops): water drop = per-drop shade in rgb (scales the bend),
+				// alpha 0. Goo blob (poison / vomit, ScreenDrops.SpawnGoo) = goo colour in rgb, tint
+				// strength in alpha.
+				float isGoo = saturate(i.color.a * 1000.0);
+				float3 col = tex2D(_MainTex, i.uv + n.xy * lerp(i.color.r, 0.8, isGoo)).rgb;
+				// Goo: the view through the blob is recoloured by its brightness, so it reads as the goo
+				// colour whatever the scene's hue (a straight multiply went near-black over the teal
+				// bunker), plus a wet highlight where the blob's surface faces the light. Water drops
+				// are unchanged.
+				float lum = dot(col, float3(0.3, 0.59, 0.11));
+				float3 gooCol = i.color.rgb * (lum * 1.8 + 0.25);
+				gooCol += pow(saturate(dot(n, float3(-0.43, 0.57, 0.7))), 16.0) * 0.8;
+				col = lerp(col, gooCol, i.color.a);
+				// The old droplet colour (SetDropletsColor) stays a water-only tint.
+				col += _Color.rgb * i.intensity * (1.0 - isGoo);
+				// Goo fades out at the end of its life; water drops keep their old full alpha.
+				float a = normalSample.a * lerp(1.0, saturate(i.intensity * 2.5), isGoo);
 				//return normalSample;
-				return half4(col, normalSample.a);
+				return half4(col, a);
 			}
 			ENDCG
 		}

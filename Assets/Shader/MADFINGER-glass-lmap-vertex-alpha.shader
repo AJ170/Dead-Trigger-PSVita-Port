@@ -14,6 +14,7 @@ Shader "MADFINGER/Glass/Lightmap + Cube Env + Per Vertex Alpha (Optimized)" {
 			Blend SrcAlpha OneMinusSrcAlpha
 
 			CGPROGRAM
+			#include "DTLightmap.cginc"
 			#pragma vertex vert
 			#pragma fragment frag
 
@@ -97,11 +98,10 @@ Shader "MADFINGER/Glass/Lightmap + Cube Env + Per Vertex Alpha (Optimized)" {
 				half3 finalColor = baseColor.rgb + reflectedColor;
 
 				// Apply lightmap
-				half3 lightmap = DecodeLightmap(UNITY_SAMPLE_TEX2D(unity_Lightmap, i.uv1));
-#if defined(SHADER_API_PSP2)
-    lightmap *= 0.4;
-#endif
-				finalColor *= (2.0 * lightmap);
+				// The levels' lightmaps are the original game's, read raw: DecodeLightmap() takes a square root on the Vita
+				// (UNITY_FORCE_LINEAR_READ_FOR_RGBM), which turned orange beige. DT_LIGHTMAP_SCALE (DTLightmap.cginc) sets the brightness.
+				half3 lightmap = UNITY_SAMPLE_TEX2D(unity_Lightmap, i.uv1).rgb;
+				finalColor *= (DT_LIGHTMAP_SCALE * lightmap);
 
 				// Output with per-vertex alpha
 				return half4(finalColor, baseColor.a * i.color.a) + half4(_ScreenTint.xyz, 0.0);

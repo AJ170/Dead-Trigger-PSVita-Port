@@ -114,6 +114,7 @@ inline float4 AnimateVertex2(float4 pos, float3 normal, float4 animParams,float4
 
 	Pass {
 		CGPROGRAM
+		#include "DTLightmap.cginc"
 		#pragma debug
 		#pragma vertex vert
 		#pragma fragment frag
@@ -127,7 +128,9 @@ inline float4 AnimateVertex2(float4 pos, float3 normal, float4 animParams,float4
 			c.a = tex.a;
 			
 			#ifndef LIGHTMAP_OFF
-			fixed3 lm = DecodeLightmap (UNITY_SAMPLE_TEX2D(unity_Lightmap, i.lmap));
+			// The levels' lightmaps are the original game's, read raw: DecodeLightmap() takes a square root on the Vita
+			// (UNITY_FORCE_LINEAR_READ_FOR_RGBM), which turned orange beige. DT_LIGHTMAP_SCALE (DTLightmap.cginc) sets the brightness.
+			fixed3 lm = DT_LIGHTMAP_SCALE * UNITY_SAMPLE_TEX2D(unity_Lightmap, i.lmap).rgb;
 			c.rgb *= lm;
 			#endif
 			

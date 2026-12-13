@@ -60,6 +60,11 @@ public class GuiOptions
 	// mechanism the melee/iron-sight hide already uses, so it re-asserts every frame.
 	public static bool crosshair = true;
 
+	// The BLOOM slider, 0..1: 0 = no glow (as the original game, which never ran its bloom) up to 1 = the level's own
+	// BloomAndFlares glow times VitaPostFx.BloomAtFullSlider. VitaPostFx reads it every frame; at 0 the composer's
+	// full-screen passes are skipped too.
+	public static float bloom = 0f;
+
 	public static float musicVolume = 1f;
 
 	public static bool subtitles = true;
@@ -105,6 +110,8 @@ public class GuiOptions
 	private static bool DefaultVsync30 = false;
 
 	private static bool DefaultCrosshair = true;
+
+	private static float DefaultBloom = 0f;
 
 	public static bool leftHandControlsNeedUpdate = false;
 
@@ -203,6 +210,7 @@ public class GuiOptions
 		musicOn = DefaultMusicOn;
 		vsync30 = DefaultVsync30;
 		crosshair = DefaultCrosshair;
+		bloom = DefaultBloom;
 		ApplyVSync();
 		graphicDetail = GetDefaultGraphics();
 		showMogaHelp = true;
@@ -281,6 +289,7 @@ public class GuiOptions
 		PlayerPrefs.SetInt("OptionsMusicOn", musicOn ? 1 : 0);
 		PlayerPrefs.SetInt("OptionsVsync30", vsync30 ? 1 : 0);
 		PlayerPrefs.SetInt("OptionsCrosshair", crosshair ? 1 : 0);
+		PlayerPrefs.SetFloat("OptionsBloom", bloom);
 		PlayerPrefs.SetInt("OptionsShowMogaHelp", showMogaHelp ? 1 : 0);
 		PlayerPrefs.SetInt("OptionsLeftHandControlsNeedUpdate", leftHandControlsNeedUpdate ? 1 : 0);
 	}
@@ -317,6 +326,7 @@ public class GuiOptions
 		musicOn = PlayerPrefs.GetInt("OptionsMusicOn", DefaultMusicOn ? 1 : 0) != 0;
 		vsync30 = PlayerPrefs.GetInt("OptionsVsync30", DefaultVsync30 ? 1 : 0) != 0;
 		crosshair = PlayerPrefs.GetInt("OptionsCrosshair", DefaultCrosshair ? 1 : 0) != 0;
+		bloom = Mathf.Clamp01(PlayerPrefs.GetFloat("OptionsBloom", DefaultBloom));
 		ApplyVSync();
 		if ((bool)MusicManager.Instance)
 		{

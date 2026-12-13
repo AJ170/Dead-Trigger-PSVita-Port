@@ -18,6 +18,7 @@ Shader "Vita/Environment/Cube Env Map - LightProbe SH" {
 			Tags { "LightMode" = "ForwardBase" "RenderType" = "Opaque" }
 
 			CGPROGRAM
+			#include "DTLightmap.cginc"
 			#pragma vertex vert
 			#pragma fragment frag
 			#pragma target 2.0
@@ -99,6 +100,7 @@ Shader "Vita/Environment/Cube Env Map - LightProbe SH" {
 				half3 finalColor = (mainTex.rgb * i.shColor)
 				                 + (cubeColor * reflectAmount);
 
+				finalColor *= DT_PROBE_SCALE;
 				return half4(finalColor, 1.0) + _ScreenTint;
 			}
 			ENDCG

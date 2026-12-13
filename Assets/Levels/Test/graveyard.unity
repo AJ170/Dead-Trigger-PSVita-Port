@@ -952,6 +952,7 @@ GameObject:
   serializedVersion: 5
   m_Component:
   - component: {fileID: 945}
+  - component: {fileID: 2135935183}
   m_Layer: 0
   m_Name: flara
   m_TagString: Untagged
@@ -1470,6 +1471,7 @@ GameObject:
   serializedVersion: 5
   m_Component:
   - component: {fileID: 976}
+  - component: {fileID: 2135935185}
   m_Layer: 0
   m_Name: flara
   m_TagString: Untagged
@@ -4223,6 +4225,7 @@ GameObject:
   serializedVersion: 5
   m_Component:
   - component: {fileID: 1139}
+  - component: {fileID: 2135935182}
   m_Layer: 0
   m_Name: flara
   m_TagString: Untagged
@@ -7744,6 +7747,7 @@ GameObject:
   serializedVersion: 5
   m_Component:
   - component: {fileID: 1347}
+  - component: {fileID: 2135935180}
   m_Layer: 0
   m_Name: flara
   m_TagString: Untagged
@@ -9058,6 +9062,7 @@ GameObject:
   serializedVersion: 5
   m_Component:
   - component: {fileID: 1425}
+  - component: {fileID: 2135935181}
   m_Layer: 0
   m_Name: flara
   m_TagString: Untagged
@@ -14116,6 +14121,7 @@ GameObject:
   serializedVersion: 5
   m_Component:
   - component: {fileID: 1725}
+  - component: {fileID: 2135935184}
   m_Layer: 0
   m_Name: flara
   m_TagString: Untagged
@@ -27444,7 +27450,7 @@ MeshRenderer:
   m_PrefabParentObject: {fileID: 0}
   m_PrefabInternal: {fileID: 0}
   m_GameObject: {fileID: 6}
-  m_Enabled: 1
+  m_Enabled: 0
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_DynamicOccludee: 1
@@ -91994,3 +92000,93 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2971ce88576fe6c15a805e1b867f0857, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!123 &2135935180
+LensFlare:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 461}
+  m_Enabled: 1
+  m_Flare: {fileID: 12100000, guid: 1648f613770323f4c825cd3bbf9d0ef4, type: 2}
+  m_Color: {r: 1, g: 0.92220414, b: 0.7761194, a: 1}
+  m_Brightness: 1.5
+  m_FadeSpeed: 3
+  m_IgnoreLayers:
+    serializedVersion: 2
+    m_Bits: 3862
+  m_Directional: 0
+--- !u!123 &2135935181
+LensFlare:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 539}
+  m_Enabled: 1
+  m_Flare: {fileID: 12100000, guid: 1648f613770323f4c825cd3bbf9d0ef4, type: 2}
+  m_Color: {r: 1, g: 0.92220414, b: 0.7761194, a: 1}
+  m_Brightness: 1.5
+  m_FadeSpeed: 3
+  m_IgnoreLayers:
+    serializedVersion: 2
+    m_Bits: 3862
+  m_Directional: 0
+--- !u!123 &2135935182
+LensFlare:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 253}
+  m_Enabled: 1
+  m_Flare: {fileID: 12100000, guid: 1648f613770323f4c825cd3bbf9d0ef4, type: 2}
+  m_Color: {r: 1, g: 0.92220414, b: 0.7761194, a: 1}
+  m_Brightness: 1.5
+  m_FadeSpeed: 3
+  m_IgnoreLayers:
+    serializedVersion: 2
+    m_Bits: 3862
+  m_Directional: 0
+--- !u!123 &2135935183
+LensFlare:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 59}
+  m_Enabled: 1
+  m_Flare: {fileID: 12100000, guid: 1648f613770323f4c825cd3bbf9d0ef4, type: 2}
+  m_Color: {r: 1, g: 0.92220414, b: 0.7761194, a: 1}
+  m_Brightness: 1.5
+  m_FadeSpeed: 3
+  m_IgnoreLayers:
+    serializedVersion: 2
+    m_Bits: 3862
+  m_Directional: 0
+--- !u!123 &2135935184
+LensFlare:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 839}
+  m_Enabled: 1
+  m_Flare: {fileID: 12100000, guid: 1648f613770323f4c825cd3bbf9d0ef4, type: 2}
+  m_Color: {r: 1, g: 0.92220414, b: 0.7761194, a: 1}
+  m_Brightness: 1.5
+  m_FadeSpeed: 3
+  m_IgnoreLayers:
+    serializedVersion: 2
+    m_Bits: 3862
+  m_Directional: 0
+--- !u!123 &2135935185
+LensFlare:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 90}
+  m_Enabled: 1
+  m_Flare: {fileID: 12100000, guid: 1648f613770323f4c825cd3bbf9d0ef4, type: 2}
+  m_Color: {r: 1, g: 0.92220414, b: 0.7761194, a: 1}
+  m_Brightness: 1.5
+  m_FadeSpeed: 3
+  m_IgnoreLayers:
+    serializedVersion: 2
+    m_Bits: 3862
+  m_Directional: 0

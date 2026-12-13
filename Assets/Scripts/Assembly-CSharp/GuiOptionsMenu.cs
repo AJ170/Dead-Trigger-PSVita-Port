@@ -39,6 +39,8 @@ public class GuiOptionsMenu : MonoBehaviour
 
 	private static string s_SliderAimFovName = "AimFOV_Slider";
 
+	private static string s_SliderBloomName = "Bloom_Slider";
+
 	private static string s_SwitchVsyncName = "VSync_Switch";
 
 	private static string s_SwitchCrosshairName = "Crosshair_Switch";
@@ -72,6 +74,8 @@ public class GuiOptionsMenu : MonoBehaviour
 	private GUIBase_Slider m_SliderFov;
 
 	private GUIBase_Slider m_SliderAimFov;
+
+	private GUIBase_Slider m_SliderBloom;
 
 	private GUIBase_Switch m_SwitchVsync;
 
@@ -198,6 +202,13 @@ public class GuiOptionsMenu : MonoBehaviour
 		{
 			m_SwitchCrosshair.SetValue(GuiOptions.crosshair);
 		}
+		// BLOOM is on the graphics page (added by Tools > GUI > Add Bloom Slider). Optional, so a menu without the
+		// row (Gui_4_3, which the Vita never loads) stays quiet.
+		m_SliderBloom = RegisterOptionalSlider(m_LayoutOptSounds, s_SliderBloomName, OnBloomSliderChange);
+		if (m_SliderBloom != null)
+		{
+			m_SliderBloom.SetValue(GuiOptions.bloom);
+		}
 		m_Graphic_Pivot = MFGuiManager.Instance.GetPivot("GraphicDetails_Pivot");
 		m_GraphicEnum = GuiBaseUtils.PrepareEnum(m_LayoutOptSounds, "GraphDetails_Enum", OnGraphicChanged);
 		m_GraphicEnum.SetValue(GuiOptions.graphicDetail);
@@ -257,6 +268,10 @@ public class GuiOptionsMenu : MonoBehaviour
 		if (m_SwitchCrosshair != null)
 		{
 			m_SwitchCrosshair.SetValue(GuiOptions.crosshair);
+		}
+		if (m_SliderBloom != null)
+		{
+			m_SliderBloom.SetValue(GuiOptions.bloom);
 		}
 		if (m_MusicOn_Switch != null)
 		{
@@ -402,6 +417,32 @@ public class GuiOptionsMenu : MonoBehaviour
 			sw.RegisterDelegate(d);
 		}
 		return sw;
+	}
+
+	// As RegisterOptionalSwitch, for a slider.
+	private GUIBase_Slider RegisterOptionalSlider(GUIBase_Layout layout, string name, GUIBase_Slider.ChangeValueDelegate d)
+	{
+		if (layout == null)
+		{
+			return null;
+		}
+		GUIBase_Widget widget = layout.GetWidget(name, false);
+		if (widget == null)
+		{
+			return null;
+		}
+		GUIBase_Slider slider = widget.GetComponent<GUIBase_Slider>();
+		if (slider != null)
+		{
+			slider.RegisterChangeValueDelegate(d);
+		}
+		return slider;
+	}
+
+	private void OnBloomSliderChange(float val)
+	{
+		// No explicit apply needed - VitaPostFx reads GuiOptions.bloom every frame.
+		GuiOptions.bloom = Mathf.Clamp01(val);
 	}
 
 	private void OnCrosshairChange(bool switchValue)

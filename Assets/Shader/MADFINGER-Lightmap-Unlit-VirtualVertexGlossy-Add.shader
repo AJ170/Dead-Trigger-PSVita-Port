@@ -84,6 +84,7 @@ Shader "MADFINGER/Environment/Virtual Gloss Per-Vertex Additive (Supports Lightm
 
 		Pass {
 			CGPROGRAM
+			#include "DTLightmap.cginc"
 			#pragma vertex vert
 			#pragma fragment frag
 			#pragma multi_compile_fog
@@ -101,7 +102,9 @@ Shader "MADFINGER/Environment/Virtual Gloss Per-Vertex Additive (Supports Lightm
 
 				// Apply lightmap if available
 				#ifndef LIGHTMAP_OFF
-				fixed3 lightmap = DecodeLightmap(UNITY_SAMPLE_TEX2D(unity_Lightmap, i.uvLightmap));
+				// The levels' lightmaps are the original game's, read raw: DecodeLightmap() takes a square root on the Vita
+				// (UNITY_FORCE_LINEAR_READ_FOR_RGBM), which turned orange beige. DT_LIGHTMAP_SCALE (DTLightmap.cginc) sets the brightness.
+				fixed3 lightmap = DT_LIGHTMAP_SCALE * UNITY_SAMPLE_TEX2D(unity_Lightmap, i.uvLightmap).rgb;
 				baseColor.rgb *= lightmap;
 				#endif
 
